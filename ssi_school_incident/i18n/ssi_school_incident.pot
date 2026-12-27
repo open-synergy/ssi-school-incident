@@ -909,6 +909,14 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_school_incident
+#: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__note
+#: model:ir.model.fields,help:ssi_school_incident.field_school_incident__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__subject_note
 msgid ""
 "Free-text context for this alert, e.g. which subject(s) are below the "
@@ -1572,6 +1580,18 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident__parent_partner_id
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_parent_contact__parent_partner_id
 msgid "Parent/Guardian Contact"
+msgstr ""
+
+#. module: ssi_school_incident
+#: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__company_partner_id
+#: model:ir.model.fields,help:ssi_school_incident.field_school_incident__company_partner_id
+#: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_school_incident
@@ -2254,6 +2274,18 @@ msgstr ""
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_incident__contact_method__whatsapp
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_incident_parent_contact__contact_method__whatsapp
 msgid "WhatsApp"
+msgstr ""
+
+#. module: ssi_school_incident
+#: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__state
+#: model:ir.model.fields,help:ssi_school_incident.field_school_incident__state
+#: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_school_incident
