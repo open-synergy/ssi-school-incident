@@ -117,6 +117,11 @@ msgid "Academic"
 msgstr ""
 
 #. module: ssi_school_incident
+#: model:ir.module.category,name:ssi_school_incident.school_academic_alert_data_ownership_module_category
+msgid "Academic Alert"
+msgstr ""
+
+#. module: ssi_school_incident
 #: code:addons/ssi_school_incident/models/school_academic_alert.py:0
 #, python-format
 msgid "Academic Alert (%s): %s"
@@ -297,6 +302,13 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__alert_level_id
 #: model_terms:ir.ui.view,arch_db:ssi_school_incident.school_academic_alert_view_search
 msgid "Alert Level"
+msgstr ""
+
+#. module: ssi_school_incident
+#: model:res.groups,name:ssi_school_incident.school_academic_alert_all_group
+#: model:res.groups,name:ssi_school_incident.school_incident_all_group
+#: model:res.groups,name:ssi_school_incident.school_incident_weekly_review_all_group
+msgid "All"
 msgstr ""
 
 #. module: ssi_school_incident
@@ -505,6 +517,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__company_id
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident__company_id
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_weekly_review__company_id
+#: model:res.groups,name:ssi_school_incident.school_academic_alert_company_group
+#: model:res.groups,name:ssi_school_incident.school_incident_company_group
+#: model:res.groups,name:ssi_school_incident.school_incident_weekly_review_company_group
 msgid "Company"
 msgstr ""
 
@@ -513,6 +528,13 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident__company_partner_id
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_weekly_review__company_partner_id
 msgid "Company Partner"
+msgstr ""
+
+#. module: ssi_school_incident
+#: model:res.groups,name:ssi_school_incident.school_academic_alert_company_child_group
+#: model:res.groups,name:ssi_school_incident.school_incident_company_child_group
+#: model:res.groups,name:ssi_school_incident.school_incident_weekly_review_company_child_group
+msgid "Company and All Child Companies"
 msgstr ""
 
 #. module: ssi_school_incident
@@ -2199,8 +2221,18 @@ msgid "Users that can approve/reject document"
 msgstr ""
 
 #. module: ssi_school_incident
+#: model:res.groups,name:ssi_school_incident.school_incident_validator_group
+msgid "Validator"
+msgstr ""
+
+#. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_escalation_criteria__verification_method
 msgid "Verification Method"
+msgstr ""
+
+#. module: ssi_school_incident
+#: model:res.groups,name:ssi_school_incident.school_incident_viewer_group
+msgid "Viewer"
 msgstr ""
 
 #. module: ssi_school_incident
@@ -2243,6 +2275,11 @@ msgstr ""
 #: model:ir.actions.act_window,name:ssi_school_incident.school_incident_weekly_review_action
 #: model:ir.ui.menu,name:ssi_school_incident.school_incident_weekly_review_menu
 msgid "Weekly Case Reviews"
+msgstr ""
+
+#. module: ssi_school_incident
+#: model:ir.module.category,name:ssi_school_incident.school_incident_weekly_review_data_ownership_module_category
+msgid "Weekly Review"
 msgstr ""
 
 #. module: ssi_school_incident
