@@ -1,6 +1,6 @@
 # Print School Incident Weekly Review
 
-> **Module:** ssi_school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident_weekly_review`\
 > **Menu:** School > Incident > Weekly Case Reviews\
 > **Actor:** any authenticated user\

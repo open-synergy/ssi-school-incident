@@ -1,6 +1,6 @@
 # Print School Academic Alert
 
-> **Module:** ssi_school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_academic_alert`\
 > **Menu:** School > Incident > Academic Alerts\
 > **Actor:** any authenticated user\

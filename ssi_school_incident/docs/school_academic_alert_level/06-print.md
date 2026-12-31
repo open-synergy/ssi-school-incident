@@ -1,6 +1,6 @@
 # Print Academic Alert Level
 
-> **Module:** ssi_school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_academic_alert_level`\
 > **Menu:** School > Configuration > Incident > Academic Alert Levels\
 > **Actor:** any authenticated user\

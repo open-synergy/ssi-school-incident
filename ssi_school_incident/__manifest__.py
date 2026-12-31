@@ -28,6 +28,7 @@
         "security/res_groups/school_incident_escalation_criteria.xml",
         "security/res_groups/school_incident_type.xml",
         "security/res_group_data.xml",
+        "security/res_groups/school_incident.xml",
         "security/res_groups/school_academic_alert.xml",
         "security/res_groups/school_incident_weekly_review.xml",
         "security/ir_model_access/school_incident_type.xml",

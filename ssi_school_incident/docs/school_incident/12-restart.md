@@ -1,17 +1,17 @@
 # Restart School Incident
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident`\
 > **Menu:** School > Incident > Incidents\
-> **Actor:** user in group \_Officer (Counselor/Vice Principal)* or higher\
+> **Actor:** user in group _Validator_ or higher\
 > **State:** `cancel` | `reject` → `draft`\
 > **Requires:** `10-cancel`
 
 ## Pre-Condition
 
 - **Record:** Status is **Cancelled** or **Rejected**.
-- **Access:** User has _Can Restart_ access right (belongs to the Officer
-  (Counselor/Vice Principal) group or higher).
+- **Access:** User has _Can Restart_ access right (belongs to the Validator group or
+  higher).
 
 ## Flow
 

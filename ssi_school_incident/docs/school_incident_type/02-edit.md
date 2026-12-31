@@ -1,9 +1,9 @@
 # Edit Incident Type
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident_type`\
 > **Menu:** School > Configuration > Incident > Incident Types\
-> **Actor:** user in group \_Manager (Principal)*\
+> **Actor:** user in group _Manager (Principal)_\
 > **Requires:** `01-create`
 
 ## Pre-Condition
@@ -21,6 +21,9 @@
 ## Post-Condition
 
 - The Incident Type record is updated with the new values.
-- School Incident cases already logged with this Incident Type keep their own Handling
-  Level and SLA values (they are only defaulted at creation time, via onchange); only
-  new cases pick up the updated defaults.
+- School Incident cases already logged with this Incident Type keep their Handling
+  Level; the Default Handling Level is only applied when a case is created.
+- Changing the First Contact SLA (Hour) recalculates the First Contact Deadline, and
+  therefore the overdue flag, of every existing case of this Incident Type, whatever its
+  state.
+- The Resolution Deadline of existing cases does not change.

@@ -1,9 +1,9 @@
 # Delete Incident Type
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident_type`\
 > **Menu:** School > Configuration > Incident > Incident Types\
-> **Actor:** user in group \_Manager (Principal)*\
+> **Actor:** user in group _Manager (Principal)_\
 > **Requires:** `01-create`
 
 ## Pre-Condition

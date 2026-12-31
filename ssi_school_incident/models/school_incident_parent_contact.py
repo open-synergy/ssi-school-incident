@@ -5,6 +5,7 @@
 from datetime import datetime
 
 from odoo import api, fields, models
+from odoo.osv import expression
 
 
 class SchoolIncidentParentContact(models.Model):
@@ -115,6 +116,66 @@ class SchoolIncidentParentContact(models.Model):
                 )
             )[:1]
             record.is_first_contact = record in earliest
+
+    def name_get(self):
+        """Return ``<incident> - <parent> (<contact date>)`` as name.
+
+        The model has no ``name`` field, so the display name is composed
+        from the incident, the contacted parent/guardian, and the Contact
+        Date & Time (shown in the user's time zone). Empty parts are
+        skipped.
+
+        :return: list of ``(id, display name)`` tuples
+        """
+        result = []
+        for record in self:
+            parts = [
+                record.incident_id.display_name,
+                record.parent_partner_id.name,
+            ]
+            name = " - ".join(part for part in parts if part)
+            if record.contact_datetime:
+                local_datetime = fields.Datetime.context_timestamp(
+                    record, record.contact_datetime
+                )
+                name = "%s (%s)" % (
+                    name,
+                    fields.Datetime.to_string(local_datetime),
+                )
+            result.append((record.id, name.strip()))
+        return result
+
+    @api.model
+    def _name_search(
+        self, name="", args=None, operator="ilike", limit=100, name_get_uid=None
+    ):
+        """Search entries by incident number or parent/guardian name.
+
+        The model has no ``_rec_name`` to search on, so the typed text is
+        matched against ``incident_id.name`` and
+        ``parent_partner_id.name``. Negative operators require both not
+        to match.
+
+        :param name: text typed by the user
+        :param args: additional search domain
+        :param operator: comparison operator
+        :param limit: maximum number of records
+        :param name_get_uid: user used for the access rights check
+        :return: the matching record ids
+        """
+        args = list(args or [])
+        if not (name == "" and operator == "ilike"):
+            combine = expression.OR
+            if operator in expression.NEGATIVE_TERM_OPERATORS:
+                combine = expression.AND
+            domain = combine(
+                [
+                    [("incident_id.name", operator, name)],
+                    [("parent_partner_id.name", operator, name)],
+                ]
+            )
+            args = expression.AND([domain, args])
+        return self._search(args, limit=limit, access_rights_uid=name_get_uid)
 
     @api.onchange(
         "incident_id",

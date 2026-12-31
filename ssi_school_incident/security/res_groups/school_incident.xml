@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 OpenSynergy Indonesia
+     Copyright 2026 PT. Simetri Sinergi Indonesia
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+
+<!-- Data Ownership Groups: All -> Company and All Child Companies ->
+     Company. They reuse the existing school_incident data ownership
+     category, which is also referenced by the Operating Unit glue module. -->
+<record id="school_incident_company_group" model="res.groups">
+    <field name="name">Company</field>
+    <field name="category_id" ref="school_incident_data_ownership_module_category" />
+</record>
+
+<record id="school_incident_company_child_group" model="res.groups">
+    <field name="name">Company and All Child Companies</field>
+    <field name="category_id" ref="school_incident_data_ownership_module_category" />
+    <field name="implied_ids" eval="[(4, ref('school_incident_company_group'))]" />
+</record>
+
+<record id="school_incident_all_group" model="res.groups">
+    <field name="name">All</field>
+    <field name="category_id" ref="school_incident_data_ownership_module_category" />
+    <field
+            name="implied_ids"
+            eval="[(4, ref('school_incident_company_child_group'))]"
+        />
+    <field
+            name="users"
+            eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"
+        />
+</record>
+
+</odoo>

@@ -1,9 +1,9 @@
 # Reload Template Policy — School Incident
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident`\
 > **Menu:** School > Incident > Incidents\
-> **Actor:** administrator in group \_Settings / Technical Settings*\
+> **Actor:** administrator in group _Settings / Technical Settings_\
 > **Requires:** `01-create`
 
 ## Pre-Condition

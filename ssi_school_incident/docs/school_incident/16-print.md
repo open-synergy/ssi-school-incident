@@ -1,6 +1,6 @@
 # Print School Incident
 
-> **Module:** ssi_school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident`\
 > **Menu:** School > Incident > Incidents\
 > **Actor:** any authenticated user\

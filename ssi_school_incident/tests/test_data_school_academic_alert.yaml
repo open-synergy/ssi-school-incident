@@ -904,6 +904,10 @@ scenarios:
         values:
           date_alert: 2026-07-09
           student_id: "REC: student.id"
+
+      - step: "Assert the alert is created in draft"
+        action: "assert"
+        target: "alert_group_test"
         asserts:
           state:
             type: "value"

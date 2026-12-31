@@ -1,9 +1,9 @@
 # Create Incident Type
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident_type`\
 > **Menu:** School > Configuration > Incident > Incident Types\
-> **Actor:** user in group \_Configurator: Incident Type*
+> **Actor:** user in group _Configurator: Incident Type_
 
 ## Pre-Condition
 

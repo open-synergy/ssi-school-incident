@@ -172,6 +172,7 @@ class SchoolAcademicAlert(models.Model):
         comodel_name="school_academic_alert_level",
         readonly=True,
         copy=False,
+        ondelete="restrict",
         help=(
             "Academic Alert Level triggered by the last evaluation (via "
             "the Evaluate button). Left empty when no configured level "
@@ -245,6 +246,7 @@ class SchoolAcademicAlert(models.Model):
             "restart_ok",
             "restart_approval_ok",
             "manual_number_ok",
+            "open_ok",
             "evaluate_ok",
             "create_incident_ok",
         ]
@@ -289,14 +291,16 @@ class SchoolAcademicAlert(models.Model):
                     nocopy=True,
                 )
             except Exception as error:
-                error_message = _(
-                    """
+                error_message = (
+                    _(
+                        """
 Context: Evaluate Academic Alert
 Database ID: %s
 Problem: Evaluation Context could not be evaluated: %s
 Solution: Fix the Evaluation Context so it is valid Python source that
 only assigns local variables, e.g. 'trigger_count = 3'
 """
+                    )
                     % (self.id, error)
                 )
                 raise UserError(error_message)
@@ -318,14 +322,16 @@ only assigns local variables, e.g. 'trigger_count = 3'
                     nocopy=True,
                 )
             except Exception as error:
-                error_message = _(
-                    """
+                error_message = (
+                    _(
+                        """
 Context: Evaluate Academic Alert
 Database ID: %s
 Problem: Python Code of Academic Alert Level '%s' could not be evaluated: %s
 Solution: Fix the Python Code of that Academic Alert Level so it sets a
 boolean local variable named 'result'
 """
+                    )
                     % (self.id, level.name, error)
                 )
                 raise UserError(error_message)
@@ -365,8 +371,9 @@ boolean local variable named 'result'
         self.ensure_one()
         color = self.alert_level_id.color
         if not self.alert_level_id or color not in INCIDENT_ALLOWED_COLORS:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Create Incident from Academic Alert
 Database ID: %s
 Problem: Creating an Incident is only allowed for Orange or Red alert
@@ -374,6 +381,7 @@ levels
 Solution: Evaluate this alert first (button Evaluate) using an Evaluation
 Context that triggers an Orange/Red Academic Alert Level, then try again
 """
+                )
                 % (self.id,)
             )
             raise UserError(error_message)

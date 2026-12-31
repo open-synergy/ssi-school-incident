@@ -13,4 +13,40 @@
     <field name="perm_read" eval="1" />
     <field name="perm_create" eval="1" />
 </record>
+
+<record id="school_academic_alert_company_group_rule" model="ir.rule">
+    <field name="name">School Academic Alert - Company Data Ownership</field>
+    <field name="model_id" ref="model_school_academic_alert" />
+    <field name="groups" eval="[(4, ref('school_academic_alert_company_group'))]" />
+    <field name="domain_force">[('company_id','=',user.company_id.id)]</field>
+    <field name="perm_unlink" eval="1" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="1" />
+</record>
+
+<record id="school_academic_alert_companies_rule" model="ir.rule">
+    <field name="name">School Academic Alert - Company and All Child Companies</field>
+    <field name="model_id" ref="model_school_academic_alert" />
+    <field
+            name="groups"
+            eval="[(4, ref('school_academic_alert_company_child_group'))]"
+        />
+    <field name="domain_force">[('company_id','in',user.company_ids.ids)]</field>
+    <field name="perm_unlink" eval="1" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="1" />
+</record>
+
+<record id="school_academic_alert_all_rule" model="ir.rule">
+    <field name="name">School Academic Alert - All</field>
+    <field name="model_id" ref="model_school_academic_alert" />
+    <field name="groups" eval="[(4, ref('school_academic_alert_all_group'))]" />
+    <field name="domain_force">[(1,'=',1)]</field>
+    <field name="perm_unlink" eval="1" />
+    <field name="perm_write" eval="1" />
+    <field name="perm_read" eval="1" />
+    <field name="perm_create" eval="1" />
+</record>
 </odoo>

@@ -1,9 +1,9 @@
 # Create Incident Escalation Criteria
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident_escalation_criteria`\
 > **Menu:** School > Configuration > Incident > Escalation Criteria\
-> **Actor:** user in group \_Configurator: Incident Escalation Criteria*
+> **Actor:** user in group _Configurator: Incident Escalation Criteria_
 
 ## Pre-Condition
 
