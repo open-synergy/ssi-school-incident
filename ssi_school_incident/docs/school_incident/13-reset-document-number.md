@@ -1,16 +1,16 @@
 # Reset Document Number — School Incident
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident`\
 > **Menu:** School > Incident > Incidents\
-> **Actor:** user in group \_Officer (Counselor/Vice Principal)* or higher\
+> **Actor:** user in group _Validator_ or higher\
 > **Requires:** `01-create`
 
 ## Pre-Condition
 
 - **Record:** Status is **Draft**.
 - **Access:** User has _Can Input Manual Document Number_ access right (belongs to the
-  Officer (Counselor/Vice Principal) group or higher).
+  Validator group or higher).
 
 ## Flow
 

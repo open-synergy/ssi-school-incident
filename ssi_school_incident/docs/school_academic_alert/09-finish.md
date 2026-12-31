@@ -1,9 +1,9 @@
 # Finish School Academic Alert
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_academic_alert`\
 > **Menu:** School > Incident > Academic Alerts\
-> **Actor:** user in group \_Academic Alert User* or higher\
+> **Actor:** user in group _Academic Alert User_ or higher\
 > **State:** `open` → `done`\
 > **Requires:** `05-approve`
 

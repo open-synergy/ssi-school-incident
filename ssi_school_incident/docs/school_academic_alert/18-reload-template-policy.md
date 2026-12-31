@@ -1,9 +1,9 @@
 # Reload Template Policy — School Academic Alert
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_academic_alert`\
 > **Menu:** School > Incident > Academic Alerts\
-> **Actor:** administrator in group \_Settings / Technical Settings*\
+> **Actor:** administrator in group _Settings / Technical Settings_\
 > **Requires:** `01-create`
 
 ## Pre-Condition

@@ -1,9 +1,9 @@
 # Approve School Academic Alert
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_academic_alert`\
 > **Menu:** School > Incident > Academic Alerts\
-> **Actor:** approver in group \_Academic Alert Validator* or higher\
+> **Actor:** approver in group _Academic Alert Validator_ or higher\
 > **State:** `confirm` → `open`\
 > **Requires:** `04-confirm`
 

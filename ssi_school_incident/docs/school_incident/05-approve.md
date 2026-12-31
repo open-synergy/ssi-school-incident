@@ -1,9 +1,9 @@
 # Approve School Incident
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident`\
 > **Menu:** School > Incident > Incidents\
-> **Actor:** approver in group \_Officer (Counselor/Vice Principal)* or higher\
+> **Actor:** approver in group _Validator_ or higher\
 > **State:** `confirm` → `open`\
 > **Requires:** `04-confirm`
 
@@ -11,7 +11,7 @@
 
 - **Record:** Status is **Waiting for Approval**.
 - **Access:** User is registered as an approver on the active approval template (belongs
-  to the Officer (Counselor/Vice Principal) group or higher).
+  to the Validator group or higher).
 - **Access:** User has _Can Approve_ access right.
 
 ## Flow
@@ -36,7 +36,7 @@
 
 ## Post-Condition
 
-- The approval template for this case has a single approval level (Officer group), so
+- The approval template for this case has a single approval level (Validator group), so
   approving it fulfills the whole approval workflow immediately.
 - Status automatically moves to **Open** right after this approval (the system moves the
   document from Waiting for Approval directly to Open; there is no separate manual

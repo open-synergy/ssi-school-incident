@@ -1,0 +1,446 @@
+options:
+  auto_refresh: true
+
+scenarios:
+  - name: "Data Ownership Groups Are Chained"
+    steps:
+      - step: "school_incident_all_group implies school_incident_company_child_group"
+        action: "search"
+        model: "res.groups"
+        domain:
+          - ["id", "=", "REF: ssi_school_incident.school_incident_all_group"]
+          - [
+              "implied_ids",
+              "=",
+              "REF: ssi_school_incident.school_incident_company_child_group",
+            ]
+        save_as: "chain_school_incident_all_group_school_incident_company_child_group"
+        expect_count: 1
+
+      - step:
+          "school_incident_company_child_group implies school_incident_company_group"
+        action: "search"
+        model: "res.groups"
+        domain:
+          - ["id", "=", "REF: ssi_school_incident.school_incident_company_child_group"]
+          - [
+              "implied_ids",
+              "=",
+              "REF: ssi_school_incident.school_incident_company_group",
+            ]
+        save_as: "chain_school_incident_company_child_group_school_incident_company_group"
+        expect_count: 1
+
+      - step:
+          "school_academic_alert_all_group implies
+          school_academic_alert_company_child_group"
+        action: "search"
+        model: "res.groups"
+        domain:
+          - ["id", "=", "REF: ssi_school_incident.school_academic_alert_all_group"]
+          - [
+              "implied_ids",
+              "=",
+              "REF: ssi_school_incident.school_academic_alert_company_child_group",
+            ]
+        save_as: "chain_school_academic_alert_all_group_school_academic_alert_company_child_group"
+        expect_count: 1
+
+      - step:
+          "school_academic_alert_company_child_group implies
+          school_academic_alert_company_group"
+        action: "search"
+        model: "res.groups"
+        domain:
+          - [
+              "id",
+              "=",
+              "REF: ssi_school_incident.school_academic_alert_company_child_group",
+            ]
+          - [
+              "implied_ids",
+              "=",
+              "REF: ssi_school_incident.school_academic_alert_company_group",
+            ]
+        save_as: "chain_school_academic_alert_company_child_group_school_academic_alert_company_group"
+        expect_count: 1
+
+      - step:
+          "school_incident_weekly_review_all_group implies
+          school_incident_weekly_review_company_child_group"
+        action: "search"
+        model: "res.groups"
+        domain:
+          - [
+              "id",
+              "=",
+              "REF: ssi_school_incident.school_incident_weekly_review_all_group",
+            ]
+          - [
+              "implied_ids",
+              "=",
+              "REF:
+              ssi_school_incident.school_incident_weekly_review_company_child_group",
+            ]
+        save_as: "chain_school_incident_weekly_review_all_group_school_incident_weekly_review_company_child_group"
+        expect_count: 1
+
+      - step:
+          "school_incident_weekly_review_company_child_group implies
+          school_incident_weekly_review_company_group"
+        action: "search"
+        model: "res.groups"
+        domain:
+          - [
+              "id",
+              "=",
+              "REF:
+              ssi_school_incident.school_incident_weekly_review_company_child_group",
+            ]
+          - [
+              "implied_ids",
+              "=",
+              "REF: ssi_school_incident.school_incident_weekly_review_company_group",
+            ]
+        save_as: "chain_school_incident_weekly_review_company_child_group_school_incident_weekly_review_company_group"
+        expect_count: 1
+
+  - name: "Data Ownership Record Rules"
+    steps:
+      - step: "Rule of company_group on school_incident"
+        action: "search"
+        model: "ir.rule"
+        domain:
+          - ["model_id.model", "=", "school_incident"]
+          - ["groups", "=", "REF: ssi_school_incident.school_incident_company_group"]
+          - ["domain_force", "=", "[('company_id','=',user.company_id.id)]"]
+          - ["perm_read", "=", true]
+          - ["perm_write", "=", true]
+          - ["perm_create", "=", true]
+          - ["perm_unlink", "=", true]
+        save_as: "rule_school_incident_company_group"
+        expect_count: 1
+
+      - step: "Rule of company_child_group on school_incident"
+        action: "search"
+        model: "ir.rule"
+        domain:
+          - ["model_id.model", "=", "school_incident"]
+          - [
+              "groups",
+              "=",
+              "REF: ssi_school_incident.school_incident_company_child_group",
+            ]
+          - ["domain_force", "=", "[('company_id','in',user.company_ids.ids)]"]
+          - ["perm_read", "=", true]
+          - ["perm_write", "=", true]
+          - ["perm_create", "=", true]
+          - ["perm_unlink", "=", true]
+        save_as: "rule_school_incident_company_child_group"
+        expect_count: 1
+
+      - step: "Rule of all_group on school_incident"
+        action: "search"
+        model: "ir.rule"
+        domain:
+          - ["model_id.model", "=", "school_incident"]
+          - ["groups", "=", "REF: ssi_school_incident.school_incident_all_group"]
+          - ["domain_force", "=", "[(1,'=',1)]"]
+          - ["perm_read", "=", true]
+          - ["perm_write", "=", true]
+          - ["perm_create", "=", true]
+          - ["perm_unlink", "=", true]
+        save_as: "rule_school_incident_all_group"
+        expect_count: 1
+
+      - step: "Rule of company_group on school_academic_alert"
+        action: "search"
+        model: "ir.rule"
+        domain:
+          - ["model_id.model", "=", "school_academic_alert"]
+          - [
+              "groups",
+              "=",
+              "REF: ssi_school_incident.school_academic_alert_company_group",
+            ]
+          - ["domain_force", "=", "[('company_id','=',user.company_id.id)]"]
+          - ["perm_read", "=", true]
+          - ["perm_write", "=", true]
+          - ["perm_create", "=", true]
+          - ["perm_unlink", "=", true]
+        save_as: "rule_school_academic_alert_company_group"
+        expect_count: 1
+
+      - step: "Rule of company_child_group on school_academic_alert"
+        action: "search"
+        model: "ir.rule"
+        domain:
+          - ["model_id.model", "=", "school_academic_alert"]
+          - [
+              "groups",
+              "=",
+              "REF: ssi_school_incident.school_academic_alert_company_child_group",
+            ]
+          - ["domain_force", "=", "[('company_id','in',user.company_ids.ids)]"]
+          - ["perm_read", "=", true]
+          - ["perm_write", "=", true]
+          - ["perm_create", "=", true]
+          - ["perm_unlink", "=", true]
+        save_as: "rule_school_academic_alert_company_child_group"
+        expect_count: 1
+
+      - step: "Rule of all_group on school_academic_alert"
+        action: "search"
+        model: "ir.rule"
+        domain:
+          - ["model_id.model", "=", "school_academic_alert"]
+          - ["groups", "=", "REF: ssi_school_incident.school_academic_alert_all_group"]
+          - ["domain_force", "=", "[(1,'=',1)]"]
+          - ["perm_read", "=", true]
+          - ["perm_write", "=", true]
+          - ["perm_create", "=", true]
+          - ["perm_unlink", "=", true]
+        save_as: "rule_school_academic_alert_all_group"
+        expect_count: 1
+
+      - step: "Rule of company_group on school_incident_weekly_review"
+        action: "search"
+        model: "ir.rule"
+        domain:
+          - ["model_id.model", "=", "school_incident_weekly_review"]
+          - [
+              "groups",
+              "=",
+              "REF: ssi_school_incident.school_incident_weekly_review_company_group",
+            ]
+          - ["domain_force", "=", "[('company_id','=',user.company_id.id)]"]
+          - ["perm_read", "=", true]
+          - ["perm_write", "=", true]
+          - ["perm_create", "=", true]
+          - ["perm_unlink", "=", true]
+        save_as: "rule_school_incident_weekly_review_company_group"
+        expect_count: 1
+
+      - step: "Rule of company_child_group on school_incident_weekly_review"
+        action: "search"
+        model: "ir.rule"
+        domain:
+          - ["model_id.model", "=", "school_incident_weekly_review"]
+          - [
+              "groups",
+              "=",
+              "REF:
+              ssi_school_incident.school_incident_weekly_review_company_child_group",
+            ]
+          - ["domain_force", "=", "[('company_id','in',user.company_ids.ids)]"]
+          - ["perm_read", "=", true]
+          - ["perm_write", "=", true]
+          - ["perm_create", "=", true]
+          - ["perm_unlink", "=", true]
+        save_as: "rule_school_incident_weekly_review_company_child_group"
+        expect_count: 1
+
+      - step: "Rule of all_group on school_incident_weekly_review"
+        action: "search"
+        model: "ir.rule"
+        domain:
+          - ["model_id.model", "=", "school_incident_weekly_review"]
+          - [
+              "groups",
+              "=",
+              "REF: ssi_school_incident.school_incident_weekly_review_all_group",
+            ]
+          - ["domain_force", "=", "[(1,'=',1)]"]
+          - ["perm_read", "=", true]
+          - ["perm_write", "=", true]
+          - ["perm_create", "=", true]
+          - ["perm_unlink", "=", true]
+        save_as: "rule_school_incident_weekly_review_all_group"
+        expect_count: 1
+
+  - name: "Incident Workflow Groups Are Chained"
+    steps:
+      - step: "school_incident_validator_group implies school_incident_user_group"
+        action: "search"
+        model: "res.groups"
+        domain:
+          - ["id", "=", "REF: ssi_school_incident.school_incident_validator_group"]
+          - ["implied_ids", "=", "REF: ssi_school_incident.school_incident_user_group"]
+        save_as: "chain_school_incident_validator_group_school_incident_user_group"
+        expect_count: 1
+
+      - step: "school_incident_user_group implies school_incident_viewer_group"
+        action: "search"
+        model: "res.groups"
+        domain:
+          - ["id", "=", "REF: ssi_school_incident.school_incident_user_group"]
+          - [
+              "implied_ids",
+              "=",
+              "REF: ssi_school_incident.school_incident_viewer_group",
+            ]
+        save_as: "chain_school_incident_user_group_school_incident_viewer_group"
+        expect_count: 1
+
+      - step: "school_incident_officer_group implies school_incident_validator_group"
+        action: "search"
+        model: "res.groups"
+        domain:
+          - ["id", "=", "REF: ssi_school_incident.school_incident_officer_group"]
+          - [
+              "implied_ids",
+              "=",
+              "REF: ssi_school_incident.school_incident_validator_group",
+            ]
+        save_as: "chain_school_incident_officer_group_school_incident_validator_group"
+        expect_count: 1
+
+  - name: "Only A Validator May Approve An Incident"
+    steps:
+      - step: "Setup - create a user that only has the Validator group"
+        action: "create"
+        model: "res.users"
+        save_as: "validator_only"
+        values:
+          name: "Incident Validator Only"
+          login: "incident_validator_21@example.com"
+          email: "incident_validator_21@example.com"
+          groups_id:
+            [
+              [
+                6,
+                0,
+                [
+                  "REF: base.group_user",
+                  "REF: ssi_school_incident.school_incident_validator_group",
+                ],
+              ],
+            ]
+
+      - step: "Setup - create a user that only has the User group"
+        action: "create"
+        model: "res.users"
+        save_as: "user_only"
+        values:
+          name: "Incident User Only"
+          login: "incident_user_21@example.com"
+          email: "incident_user_21@example.com"
+          groups_id:
+            [
+              [
+                6,
+                0,
+                [
+                  "REF: base.group_user",
+                  "REF: ssi_school_incident.school_incident_user_group",
+                ],
+              ],
+            ]
+
+      - step: "Setup - create incident type"
+        action: "create"
+        model: "school_incident_type"
+        save_as: "incident_type"
+        values:
+          name: "Approval Rights Case"
+          code: "INCTYPE-SEC-APPROVE"
+
+      - step: "Setup - create grade type"
+        action: "create"
+        model: "school_grade_type"
+        save_as: "grade_type"
+        values:
+          name: "Grade Type for Approval Rights"
+          code: "GTSEC"
+          sequence: 10
+
+      - step: "Setup - create school"
+        action: "create"
+        model: "school"
+        save_as: "school"
+        values:
+          name: "School for Approval Rights"
+          code: "SCHSEC"
+          grade_type_id: "REC: grade_type.id"
+
+      - step: "Setup - create student contact"
+        action: "create"
+        model: "res.partner"
+        save_as: "contact"
+        values:
+          name: "Approval Rights Student Contact"
+
+      - step: "Setup - create student"
+        action: "create"
+        model: "school_student"
+        save_as: "student"
+        values:
+          name: "Approval Rights Student"
+          code: "STUSEC"
+          contact_id: "REC: contact.id"
+          school_id: "REC: school.id"
+
+      - step: "Create the incident that a plain User tries to approve"
+        action: "create"
+        model: "school_incident"
+        save_as: "incident_denied"
+        values:
+          student_id: "REC: student.id"
+          incident_type_id: "REC: incident_type.id"
+          description: "Case used to verify who may approve."
+
+      - step: "Confirm the incident that a plain User tries to approve"
+        action: "call"
+        target: "incident_denied"
+        method: "action_confirm"
+        as_user: "base.user_admin"
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+
+      - step: "A plain User cannot approve"
+        action: "call"
+        target: "incident_denied"
+        method: "action_approve_approval"
+        as_user: "user_only"
+        expect_error:
+          type: "UserError"
+          message_contains: "Document is not allowed to approve"
+
+      - step: "The denied incident stays waiting for approval"
+        action: "assert"
+        target: "incident_denied"
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+
+      - step: "Create the incident that a Validator approves"
+        action: "create"
+        model: "school_incident"
+        save_as: "incident_approved"
+        values:
+          student_id: "REC: student.id"
+          incident_type_id: "REC: incident_type.id"
+          description: "Case used to verify who may approve."
+
+      - step: "Confirm the incident that a Validator approves"
+        action: "call"
+        target: "incident_approved"
+        method: "action_confirm"
+        as_user: "base.user_admin"
+        asserts:
+          state:
+            type: "value"
+            expected: "confirm"
+
+      - step: "A Validator approves"
+        action: "call"
+        target: "incident_approved"
+        method: "action_approve_approval"
+        as_user: "validator_only"
+        asserts:
+          state:
+            type: "value"
+            expected: "open"

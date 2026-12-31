@@ -1,9 +1,9 @@
 # Escalate School Incident
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident`\
 > **Menu:** School > Incident > Incidents\
-> **Actor:** user in group \_Officer (Counselor/Vice Principal)* or higher\
+> **Actor:** user in group _Officer (Counselor/Vice Principal)_ or higher\
 > **Requires:** `05-approve`
 
 ## Pre-Condition

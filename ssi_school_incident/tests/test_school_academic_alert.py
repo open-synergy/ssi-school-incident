@@ -6,6 +6,8 @@ from odoo_yaml_test import YamlTransactionCase
 
 from odoo.tests import tagged
 
+from .common import create_minimal_student
+
 
 @tagged("post_install", "-at_install")
 class TestSchoolAcademicAlert(
@@ -28,3 +30,15 @@ class TestSchoolAcademicAlert(
         ``test_data_school_academic_alert.yaml``.
         """
         self.run_yaml_scenario("test_data_school_academic_alert.yaml")
+
+    def test_read_all_fields_includes_open_ok(self):
+        """Read every field without failing and expose ``open_ok``.
+
+        Pure Python -- trigger P1 (L-01: the return value of ``read()``
+        cannot be asserted from a scenario).
+        """
+        student = create_minimal_student(self.env, "RDALT")
+        document = self.env["school_academic_alert"].create({"student_id": student.id})
+        data = document.read()[0]
+
+        self.assertIn("open_ok", data)

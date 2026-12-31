@@ -1,9 +1,9 @@
 # Create Academic Alert Level
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_academic_alert_level`\
 > **Menu:** School > Configuration > Incident > Academic Alert Levels\
-> **Actor:** user in group \_Configurator: Academic Alert Level*
+> **Actor:** user in group _Configurator: Academic Alert Level_
 
 ## Pre-Condition
 

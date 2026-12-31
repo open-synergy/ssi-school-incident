@@ -414,6 +414,7 @@ class SchoolIncident(models.Model):
         relation="rel_school_incident_2_escalation_criteria",
         column1="incident_id",
         column2="criteria_id",
+        ondelete="restrict",
         help=(
             "Explicit criteria (Bab 8.7 of the School Guideline) selected as "
             "the justification for the most recent escalation of this "
@@ -632,13 +633,15 @@ class SchoolIncident(models.Model):
                 record.resolution_status in RESOLVED_RESOLUTION_STATUSES
                 and not record.date_resolved
             ):
-                error_message = _(
-                    """
+                error_message = (
+                    _(
+                        """
 Context: Set Resolution Status to a Resolved value
 Database ID: %s
 Problem: Resolution Date is empty while Resolution Status is Resolved
 Solution: Fill in the Resolution Date field before saving
 """
+                    )
                     % (record.id,)
                 )
                 raise UserError(error_message)
@@ -691,6 +694,7 @@ Solution: Fill in the Resolution Date field before saving
             "restart_ok",
             "restart_approval_ok",
             "manual_number_ok",
+            "open_ok",
             "escalate_ok",
         ]
         res += policy_field
@@ -724,14 +728,16 @@ Solution: Fill in the Resolution Date field before saving
         """
         self.ensure_one()
         if not escalation_criteria_ids:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Escalate incident to a higher handling tier
 Database ID: %s
 Problem: No escalation criteria selected
 Solution: Select at least one escalation criterion that justifies moving
 this case to the target handling tier
 """
+                )
                 % (self.id,)
             )
             raise UserError(error_message)
@@ -744,8 +750,9 @@ this case to the target handling tier
             lambda criteria: criteria.target_level != expected_target_level
         )
         if mismatched:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Escalate incident to handling tier %s
 Database ID: %s
 Problem: The following escalation criteria do not target this tier:
@@ -753,6 +760,7 @@ Problem: The following escalation criteria do not target this tier:
 Solution: Deselect the listed criteria, or select only criteria whose
 Target Level matches the tier being escalated to
 """
+                )
                 % (
                     target_level,
                     self.id,

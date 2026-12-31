@@ -1,9 +1,9 @@
 # Restart Approval Process — School Incident
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident`\
 > **Menu:** School > Incident > Incidents\
-> **Actor:** user in group \_User (Homeroom Teacher)* or higher\
+> **Actor:** user in group _User (Homeroom Teacher)_ or higher\
 > **Requires:** `04-confirm`
 
 ## Pre-Condition

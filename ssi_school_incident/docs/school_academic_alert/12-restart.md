@@ -1,9 +1,9 @@
 # Restart School Academic Alert
 
-> **Module:** ssi*school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_academic_alert`\
 > **Menu:** School > Incident > Academic Alerts\
-> **Actor:** user in group \_Academic Alert Validator* or higher\
+> **Actor:** user in group _Academic Alert Validator_ or higher\
 > **State:** `cancel` | `reject` → `draft`\
 > **Requires:** `10-cancel`
 

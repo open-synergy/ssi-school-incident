@@ -1,6 +1,6 @@
 # Print Incident Type
 
-> **Module:** ssi_school_incident\
+> **Module:** `ssi_school_incident`\
 > **Model:** `school_incident_type`\
 > **Menu:** School > Configuration > Incident > Incident Types\
 > **Actor:** any authenticated user\

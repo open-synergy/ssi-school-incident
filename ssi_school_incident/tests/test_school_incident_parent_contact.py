@@ -115,3 +115,43 @@ class TestSchoolIncidentParentContact(YamlTransactionCase):
 
         self.assertEqual(incident.parent_contact_count, 2)
         self.assertEqual(incident.date_first_contact, earlier)
+
+    def test_parent_contact_display_name_and_name_search(self):
+        """Compose the display name and find an entry by parent name.
+
+        Pure Python -- trigger P1 (L-01: the ``call`` action discards the
+        return value, so ``name_get`` and ``name_search`` results cannot
+        be asserted from a scenario).
+        """
+        parent = self.env["res.partner"].create({"name": "Searchable Parent NG"})
+        student = self._create_minimal_student("NG")
+        incident_type = self.env["school_incident_type"].create(
+            {"name": "Display Name Case", "code": "INCTYPE-NG"}
+        )
+        incident = self.env["school_incident"].create(
+            {
+                "student_id": student.id,
+                "incident_type_id": incident_type.id,
+                "description": "Case used to verify the contact display name.",
+            }
+        )
+        contact = self.env["school_incident_parent_contact"].create(
+            {
+                "incident_id": incident.id,
+                "parent_partner_id": parent.id,
+                "contact_datetime": datetime(2026, 7, 5, 8, 0, 0),
+                "summary": "Summary of the contact.",
+            }
+        )
+        model = self.env["school_incident_parent_contact"].with_context(tz="UTC")
+        expected = "%s - Searchable Parent NG (2026-07-05 08:00:00)" % (
+            incident.display_name,
+        )
+
+        self.assertEqual(
+            contact.with_context(tz="UTC").name_get(), [(contact.id, expected)]
+        )
+        self.assertEqual(
+            model.name_search("Searchable Parent NG"), [(contact.id, expected)]
+        )
+        self.assertFalse(model.name_search("No Such Parent NG"))
