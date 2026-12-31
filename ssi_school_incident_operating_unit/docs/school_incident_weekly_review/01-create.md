@@ -1,6 +1,6 @@
 # Create School Incident Weekly Review
 
-> **Module:** ssi_school_incident_operating_unit\
+> **Module:** `ssi_school_incident_operating_unit`\
 > **Extends:** ssi_school_incident — model `school_incident_weekly_review`, action `01-create`
 
 ## Additional Fields
