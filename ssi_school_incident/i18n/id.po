@@ -7,7 +7,8 @@ msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: \n"
-"Language-Team: \n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-school-"
+"incident-14/ssi_school_incident/id/>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -29,8 +30,11 @@ msgstr ""
 "\n"
 "Konteks: Membuat Insiden dari Peringatan Akademik\n"
 "ID Database: %s\n"
-"Masalah: Pembuatan Insiden hanya diizinkan untuk tingkat peringatan Oranye atau Merah\n"
-"Solusi: Evaluasi peringatan ini terlebih dahulu (tombol Evaluasi) menggunakan Konteks Evaluasi yang memicu Tingkat Peringatan Akademik Oranye/Merah, lalu coba lagi\n"
+"Masalah: Pembuatan Insiden hanya diizinkan untuk tingkat peringatan Oranye "
+"atau Merah\n"
+"Solusi: Evaluasi peringatan ini terlebih dahulu (tombol Evaluasi) "
+"menggunakan Konteks Evaluasi yang memicu Tingkat Peringatan Akademik Oranye/"
+"Merah, lalu coba lagi\n"
 
 #. module: ssi_school_incident
 #: code:addons/ssi_school_incident/wizards/escalate_incident.py:0
@@ -47,8 +51,10 @@ msgstr ""
 "\n"
 "Konteks: Eskalasi insiden ke tingkat penanganan yang lebih tinggi\n"
 "ID Database: %s\n"
-"Masalah: Insiden '%s' saat ini tidak diizinkan untuk dieskalasi (periksa status/kebijakan)\n"
-"Solusi: Pastikan insiden berstatus Terbuka dan Anda termasuk dalam grup yang diizinkan oleh kebijakan eskalasi\n"
+"Masalah: Insiden '%s' saat ini tidak diizinkan untuk dieskalasi (periksa "
+"status/kebijakan)\n"
+"Solusi: Pastikan insiden berstatus Terbuka dan Anda termasuk dalam grup yang "
+"diizinkan oleh kebijakan eskalasi\n"
 
 #. module: ssi_school_incident
 #: code:addons/ssi_school_incident/models/school_incident.py:0
@@ -65,7 +71,8 @@ msgstr ""
 "Konteks: Eskalasi insiden ke tingkat penanganan yang lebih tinggi\n"
 "ID Database: %s\n"
 "Masalah: Tidak ada kriteria eskalasi yang dipilih\n"
-"Solusi: Pilih setidaknya satu kriteria eskalasi yang membenarkan pemindahan kasus ini ke tingkat penanganan tujuan\n"
+"Solusi: Pilih setidaknya satu kriteria eskalasi yang membenarkan pemindahan "
+"kasus ini ke tingkat penanganan tujuan\n"
 
 #. module: ssi_school_incident
 #: code:addons/ssi_school_incident/models/school_incident.py:0
@@ -84,7 +91,8 @@ msgstr ""
 "ID Database: %s\n"
 "Masalah: Kriteria eskalasi berikut tidak menargetkan tingkat ini:\n"
 "%s\n"
-"Solusi: Batalkan pilihan kriteria yang tercantum, atau pilih hanya kriteria yang Tingkat Tujuannya sesuai dengan tingkat eskalasi\n"
+"Solusi: Batalkan pilihan kriteria yang tercantum, atau pilih hanya kriteria "
+"yang Tingkat Tujuannya sesuai dengan tingkat eskalasi\n"
 
 #. module: ssi_school_incident
 #: code:addons/ssi_school_incident/models/school_academic_alert.py:0
@@ -101,7 +109,8 @@ msgstr ""
 "Konteks: Evaluasi Peringatan Akademik\n"
 "ID Database: %s\n"
 "Masalah: Konteks Evaluasi tidak dapat dievaluasi: %s\n"
-"Solusi: Perbaiki Konteks Evaluasi agar menjadi kode sumber Python yang valid dan hanya menugaskan variabel lokal, mis. 'trigger_count = 3'\n"
+"Solusi: Perbaiki Konteks Evaluasi agar menjadi kode sumber Python yang valid "
+"dan hanya menugaskan variabel lokal, mis. 'trigger_count = 3'\n"
 
 #. module: ssi_school_incident
 #: code:addons/ssi_school_incident/models/school_academic_alert.py:0
@@ -110,15 +119,18 @@ msgid ""
 "\n"
 "Context: Evaluate Academic Alert\n"
 "Database ID: %s\n"
-"Problem: Python Code of Academic Alert Level '%s' could not be evaluated: %s\n"
+"Problem: Python Code of Academic Alert Level '%s' could not be evaluated: "
+"%s\n"
 "Solution: Fix the Python Code of that Academic Alert Level so it sets a\n"
 "boolean local variable named 'result'\n"
 msgstr ""
 "\n"
 "Konteks: Evaluasi Peringatan Akademik\n"
 "ID Database: %s\n"
-"Masalah: Kode Python dari Tingkat Peringatan Akademik '%s' tidak dapat dievaluasi: %s\n"
-"Solusi: Perbaiki Kode Python tingkat peringatan tersebut agar menetapkan variabel lokal boolean bernama 'result'\n"
+"Masalah: Kode Python dari Tingkat Peringatan Akademik '%s' tidak dapat "
+"dievaluasi: %s\n"
+"Solusi: Perbaiki Kode Python tingkat peringatan tersebut agar menetapkan "
+"variabel lokal boolean bernama 'result'\n"
 
 #. module: ssi_school_incident
 #: code:addons/ssi_school_incident/models/school_incident.py:0
@@ -133,7 +145,8 @@ msgstr ""
 "\n"
 "Konteks: Mengatur Status Penyelesaian ke nilai Terselesaikan\n"
 "ID Database: %s\n"
-"Masalah: Tanggal Penyelesaian kosong sementara Status Penyelesaian adalah Terselesaikan\n"
+"Masalah: Tanggal Penyelesaian kosong sementara Status Penyelesaian adalah "
+"Terselesaikan\n"
 "Solusi: Isi bidang Tanggal Penyelesaian sebelum menyimpan\n"
 
 #. module: ssi_school_incident
@@ -154,6 +167,13 @@ msgid "Academic"
 msgstr "Akademik"
 
 #. module: ssi_school_incident
+#: model:ir.module.category,name:ssi_school_incident.school_academic_alert_data_ownership_module_category
+#, fuzzy
+#| msgid "Academic Alerts"
+msgid "Academic Alert"
+msgstr "Peringatan Akademik"
+
+#. module: ssi_school_incident
 #: code:addons/ssi_school_incident/models/school_academic_alert.py:0
 #, python-format
 msgid "Academic Alert (%s): %s"
@@ -166,8 +186,14 @@ msgstr "Tingkat Peringatan Akademik"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__alert_level_id
-msgid "Academic Alert Level triggered by the last evaluation (via the Evaluate button). Left empty when no configured level triggers for the current Evaluation Context."
-msgstr "Tingkat Peringatan Akademik yang dipicu oleh evaluasi terakhir (melalui tombol Evaluasi). Dibiarkan kosong bila tidak ada tingkat terkonfigurasi yang terpicu untuk Konteks Evaluasi saat ini."
+msgid ""
+"Academic Alert Level triggered by the last evaluation (via the Evaluate "
+"button). Left empty when no configured level triggers for the current "
+"Evaluation Context."
+msgstr ""
+"Tingkat Peringatan Akademik yang dipicu oleh evaluasi terakhir (melalui "
+"tombol Evaluasi). Dibiarkan kosong bila tidak ada tingkat terkonfigurasi "
+"yang terpicu untuk Konteks Evaluasi saat ini."
 
 #. module: ssi_school_incident
 #: model:ir.actions.act_window,name:ssi_school_incident.school_academic_alert_level_action
@@ -293,8 +319,23 @@ msgstr "Ikon Jenis Aktivitas"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__chk_escalation_criteria_audited
-msgid "Agenda 5 (v2.0): manual confirmation that the officer has audited every Escalated case in the Incidents list below and verified it complies with Bab 8.7 -- i.e. each one has at least one Escalation Criteria entry recorded as its justification. 'Compliance' here means no case was moved to a higher handling tier without at least one matching, recorded criterion; this checkbox does not enforce that by itself, it only records that the manual audit was performed."
-msgstr "Agenda 5 (v2.0): konfirmasi manual bahwa petugas telah mengaudit setiap kasus Dieskalasi dalam daftar Insiden di bawah dan memverifikasi bahwa kasus tersebut sesuai dengan Bab 8.7 -- yaitu masing-masing memiliki setidaknya satu entri Kriteria Eskalasi yang tercatat sebagai pembenarannya. 'Kepatuhan' di sini berarti tidak ada kasus yang dipindahkan ke tingkat penanganan yang lebih tinggi tanpa setidaknya satu kriteria yang sesuai dan tercatat; kotak centang ini tidak menegakkannya sendiri, hanya mencatat bahwa audit manual telah dilakukan."
+msgid ""
+"Agenda 5 (v2.0): manual confirmation that the officer has audited every "
+"Escalated case in the Incidents list below and verified it complies with Bab "
+"8.7 -- i.e. each one has at least one Escalation Criteria entry recorded as "
+"its justification. 'Compliance' here means no case was moved to a higher "
+"handling tier without at least one matching, recorded criterion; this "
+"checkbox does not enforce that by itself, it only records that the manual "
+"audit was performed."
+msgstr ""
+"Agenda 5 (v2.0): konfirmasi manual bahwa petugas telah mengaudit setiap "
+"kasus Dieskalasi dalam daftar Insiden di bawah dan memverifikasi bahwa kasus "
+"tersebut sesuai dengan Bab 8.7 -- yaitu masing-masing memiliki setidaknya "
+"satu entri Kriteria Eskalasi yang tercatat sebagai pembenarannya. "
+"'Kepatuhan' di sini berarti tidak ada kasus yang dipindahkan ke tingkat "
+"penanganan yang lebih tinggi tanpa setidaknya satu kriteria yang sesuai dan "
+"tercatat; kotak centang ini tidak menegakkannya sendiri, hanya mencatat "
+"bahwa audit manual telah dilakukan."
 
 #. module: ssi_school_incident
 #: model_terms:ir.ui.view,arch_db:ssi_school_incident.school_incident_weekly_review_view_form
@@ -303,8 +344,16 @@ msgstr "Agenda 5 - Kriteria Eskalasi Telah Diaudit"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__chk_health_summary_available
-msgid "Agenda 6 (v2.0): confirms that a summary of this period's health-related cases (School Incidents whose Incident Type is flagged is_health) has been prepared and reviewed, so health trends are not lost inside the general incident log."
-msgstr "Agenda 6 (v2.0): mengonfirmasi bahwa ringkasan kasus terkait kesehatan pada periode ini (Insiden Sekolah yang Jenis Insidennya bertanda is_health) telah disiapkan dan ditinjau, sehingga tren kesehatan tidak hilang di dalam log insiden umum."
+msgid ""
+"Agenda 6 (v2.0): confirms that a summary of this period's health-related "
+"cases (School Incidents whose Incident Type is flagged is_health) has been "
+"prepared and reviewed, so health trends are not lost inside the general "
+"incident log."
+msgstr ""
+"Agenda 6 (v2.0): mengonfirmasi bahwa ringkasan kasus terkait kesehatan pada "
+"periode ini (Insiden Sekolah yang Jenis Insidennya bertanda is_health) telah "
+"disiapkan dan ditinjau, sehingga tren kesehatan tidak hilang di dalam log "
+"insiden umum."
 
 #. module: ssi_school_incident
 #: model_terms:ir.ui.view,arch_db:ssi_school_incident.school_incident_weekly_review_view_form
@@ -321,6 +370,13 @@ msgstr "Tanggal Peringatan"
 #: model_terms:ir.ui.view,arch_db:ssi_school_incident.school_academic_alert_view_search
 msgid "Alert Level"
 msgstr "Tingkat Peringatan"
+
+#. module: ssi_school_incident
+#: model:res.groups,name:ssi_school_incident.school_academic_alert_all_group
+#: model:res.groups,name:ssi_school_incident.school_incident_all_group
+#: model:res.groups,name:ssi_school_incident.school_incident_weekly_review_all_group
+msgid "All"
+msgstr ""
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__allowed_policy_template_ids
@@ -372,8 +428,12 @@ msgstr "Disetujui"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_escalate_incident__escalation_criteria_ids
-msgid "At least one criterion whose Target Level matches the selected Target Level above, justifying this escalation."
-msgstr "Setidaknya satu kriteria yang Tingkat Tujuannya sesuai dengan Tingkat Tujuan yang dipilih di atas, yang membenarkan eskalasi ini."
+msgid ""
+"At least one criterion whose Target Level matches the selected Target Level "
+"above, justifying this escalation."
+msgstr ""
+"Setidaknya satu kriteria yang Tingkat Tujuannya sesuai dengan Tingkat Tujuan "
+"yang dipilih di atas, yang membenarkan eskalasi ini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__message_attachment_count
@@ -501,7 +561,8 @@ msgstr ""
 #: code:addons/ssi_school_incident/models/school_incident.py:0
 #, python-format
 msgid "Case escalated to handling tier %s.<br/>Criteria: %s<br/>Reason: %s"
-msgstr "Kasus dieskalasi ke tingkat penanganan %s.<br/>Kriteria: %s<br/>Alasan: %s"
+msgstr ""
+"Kasus dieskalasi ke tingkat penanganan %s.<br/>Kriteria: %s<br/>Alasan: %s"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert_level__code
@@ -532,6 +593,9 @@ msgstr "Warna"
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__company_id
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident__company_id
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_weekly_review__company_id
+#: model:res.groups,name:ssi_school_incident.school_academic_alert_company_group
+#: model:res.groups,name:ssi_school_incident.school_incident_company_group
+#: model:res.groups,name:ssi_school_incident.school_incident_weekly_review_company_group
 msgid "Company"
 msgstr "Perusahaan"
 
@@ -541,6 +605,13 @@ msgstr "Perusahaan"
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_weekly_review__company_partner_id
 msgid "Company Partner"
 msgstr "Mitra Perusahaan"
+
+#. module: ssi_school_incident
+#: model:res.groups,name:ssi_school_incident.school_academic_alert_company_child_group
+#: model:res.groups,name:ssi_school_incident.school_incident_company_child_group
+#: model:res.groups,name:ssi_school_incident.school_incident_weekly_review_company_child_group
+msgid "Company and All Child Companies"
+msgstr ""
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__company_id
@@ -587,18 +658,37 @@ msgstr ""
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__chk_unresolved_over_7d_flagged
-msgid "Confirms that every case counted in 'Not Resolved > 7 Days' above (Agenda 2) has actually been flagged/escalated to the handler and/or their supervisor for follow-up, not merely observed in this review."
-msgstr "Mengonfirmasi bahwa setiap kasus yang dihitung dalam 'Belum Terselesaikan > 7 Hari' di atas (Agenda 2) benar-benar telah ditandai/dieskalasi kepada penangan dan/atau atasannya untuk ditindaklanjuti, bukan sekadar diamati dalam tinjauan ini."
+msgid ""
+"Confirms that every case counted in 'Not Resolved > 7 Days' above (Agenda 2) "
+"has actually been flagged/escalated to the handler and/or their supervisor "
+"for follow-up, not merely observed in this review."
+msgstr ""
+"Mengonfirmasi bahwa setiap kasus yang dihitung dalam 'Belum Terselesaikan > "
+"7 Hari' di atas (Agenda 2) benar-benar telah ditandai/dieskalasi kepada "
+"penangan dan/atau atasannya untuk ditindaklanjuti, bukan sekadar diamati "
+"dalam tinjauan ini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__chk_sla_breach_identified
-msgid "Confirms that every case counted in 'Overdue Incidents' above (Agenda 3, First Contact or Resolution SLA breach) has been identified and communicated to the relevant handling tier."
-msgstr "Mengonfirmasi bahwa setiap kasus yang dihitung dalam 'Insiden Terlambat' di atas (Agenda 3, pelanggaran SLA Kontak Pertama atau Penyelesaian) telah diidentifikasi dan dikomunikasikan kepada tingkat penanganan yang relevan."
+msgid ""
+"Confirms that every case counted in 'Overdue Incidents' above (Agenda 3, "
+"First Contact or Resolution SLA breach) has been identified and communicated "
+"to the relevant handling tier."
+msgstr ""
+"Mengonfirmasi bahwa setiap kasus yang dihitung dalam 'Insiden Terlambat' di "
+"atas (Agenda 3, pelanggaran SLA Kontak Pertama atau Penyelesaian) telah "
+"diidentifikasi dan dikomunikasikan kepada tingkat penanganan yang relevan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__chk_master_log_updated
-msgid "Confirms that the school_incident Master Log has been kept up to date for the period under review (Agenda 1 of the Weekly Case Review): every case that occurred in the period has a corresponding School Incident record."
-msgstr "Mengonfirmasi bahwa Master Log school_incident telah diperbarui untuk periode yang ditinjau (Agenda 1 Tinjauan Kasus Mingguan): setiap kasus yang terjadi pada periode tersebut memiliki catatan Insiden Sekolah yang sesuai."
+msgid ""
+"Confirms that the school_incident Master Log has been kept up to date for "
+"the period under review (Agenda 1 of the Weekly Case Review): every case "
+"that occurred in the period has a corresponding School Incident record."
+msgstr ""
+"Mengonfirmasi bahwa Master Log school_incident telah diperbarui untuk "
+"periode yang ditinjau (Agenda 1 Tinjauan Kasus Mingguan): setiap kasus yang "
+"terjadi pada periode tersebut memiliki catatan Insiden Sekolah yang sesuai."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_parent_contact__contact_datetime
@@ -662,18 +752,33 @@ msgstr "Tanggal dan waktu eskalasi terakhir kasus ini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__date_first_contact
-msgid "Date and time the assigned handler first contacted the parties involved in this case (Master Log column H). Automatically kept in sync with the earliest entry in the Parent Contacts log below whenever that log is not empty; manually editable as a fallback while no log entries have been recorded yet."
-msgstr "Tanggal dan waktu penangan yang ditugaskan pertama kali menghubungi pihak-pihak yang terlibat dalam kasus ini (kolom H Master Log). Otomatis disinkronkan dengan entri paling awal pada log Kontak Orang Tua di bawah selama log tersebut tidak kosong; dapat diubah manual sebagai cadangan selama belum ada entri log yang tercatat."
+msgid ""
+"Date and time the assigned handler first contacted the parties involved in "
+"this case (Master Log column H). Automatically kept in sync with the "
+"earliest entry in the Parent Contacts log below whenever that log is not "
+"empty; manually editable as a fallback while no log entries have been "
+"recorded yet."
+msgstr ""
+"Tanggal dan waktu penangan yang ditugaskan pertama kali menghubungi pihak-"
+"pihak yang terlibat dalam kasus ini (kolom H Master Log). Otomatis "
+"disinkronkan dengan entri paling awal pada log Kontak Orang Tua di bawah "
+"selama log tersebut tidak kosong; dapat diubah manual sebagai cadangan "
+"selama belum ada entri log yang tercatat."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_parent_contact__contact_datetime
-msgid "Date and time this particular contact with the parent/guardian took place."
+msgid ""
+"Date and time this particular contact with the parent/guardian took place."
 msgstr "Tanggal dan waktu kontak ini dengan orang tua/wali berlangsung."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__date_resolved
-msgid "Date this case was resolved (Master Log column L). Required once Resolution Status is set to one of the Resolved values."
-msgstr "Tanggal kasus ini diselesaikan (kolom L Master Log). Wajib diisi setelah Status Penyelesaian ditetapkan ke salah satu nilai Terselesaikan."
+msgid ""
+"Date this case was resolved (Master Log column L). Required once Resolution "
+"Status is set to one of the Resolved values."
+msgstr ""
+"Tanggal kasus ini diselesaikan (kolom L Master Log). Wajib diisi setelah "
+"Status Penyelesaian ditetapkan ke salah satu nilai Terselesaikan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_type__default_handling_level
@@ -683,8 +788,16 @@ msgstr "Tingkat Penanganan Default"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_type__default_handling_level
-msgid "Default handling tier assigned to incidents of this type: Tier 1 = Wali Kelas (Homeroom Teacher), Tier 2 = BK-Wakasek (Counselor/Vice Principal), Tier 3 = Kepala Sekolah (Principal). This is only the default; an actual incident case can still be escalated beyond this level."
-msgstr "Tingkat penanganan default untuk insiden dengan jenis ini: Tingkat 1 = Wali Kelas, Tingkat 2 = BK-Wakasek (Konselor/Wakil Kepala Sekolah), Tingkat 3 = Kepala Sekolah. Ini hanya nilai default; kasus insiden yang sebenarnya tetap dapat dieskalasi melebihi tingkat ini."
+msgid ""
+"Default handling tier assigned to incidents of this type: Tier 1 = Wali "
+"Kelas (Homeroom Teacher), Tier 2 = BK-Wakasek (Counselor/Vice Principal), "
+"Tier 3 = Kepala Sekolah (Principal). This is only the default; an actual "
+"incident case can still be escalated beyond this level."
+msgstr ""
+"Tingkat penanganan default untuk insiden dengan jenis ini: Tingkat 1 = Wali "
+"Kelas, Tingkat 2 = BK-Wakasek (Konselor/Wakil Kepala Sekolah), Tingkat 3 = "
+"Kepala Sekolah. Ini hanya nilai default; kasus insiden yang sebenarnya tetap "
+"dapat dieskalasi melebihi tingkat ini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident__description
@@ -693,13 +806,21 @@ msgstr "Deskripsi"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_escalation_criteria__verification_method
-msgid "Description of how to verify that this escalation criterion has been met for a given incident case."
-msgstr "Deskripsi cara memverifikasi bahwa kriteria eskalasi ini terpenuhi untuk suatu kasus insiden."
+msgid ""
+"Description of how to verify that this escalation criterion has been met for "
+"a given incident case."
+msgstr ""
+"Deskripsi cara memverifikasi bahwa kriteria eskalasi ini terpenuhi untuk "
+"suatu kasus insiden."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__action_taken
-msgid "Description of the concrete action(s) taken to handle this case (the ACTION element of the Master Log)."
-msgstr "Deskripsi tindakan konkret yang diambil untuk menangani kasus ini (elemen TINDAKAN pada Master Log)."
+msgid ""
+"Description of the concrete action(s) taken to handle this case (the ACTION "
+"element of the Master Log)."
+msgstr ""
+"Deskripsi tindakan konkret yang diambil untuk menangani kasus ini (elemen "
+"TINDAKAN pada Master Log)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_escalate_incident__display_name
@@ -715,8 +836,12 @@ msgstr "Nama Tampilan"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_escalation_criteria__sequence
-msgid "Display and evaluation order of the escalation criterion. Lower values are evaluated/shown first."
-msgstr "Urutan tampilan dan evaluasi kriteria eskalasi. Nilai yang lebih rendah dievaluasi/ditampilkan lebih dahulu."
+msgid ""
+"Display and evaluation order of the escalation criterion. Lower values are "
+"evaluated/shown first."
+msgstr ""
+"Urutan tampilan dan evaluasi kriteria eskalasi. Nilai yang lebih rendah "
+"dievaluasi/ditampilkan lebih dahulu."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__done_ok
@@ -733,8 +858,21 @@ msgstr ""
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__date_end
-msgid "End of the week (or other period) this review covers, normally the Friday the review meeting is held on. School Incidents with an Incident Date on or before this date are eligible to be pulled in by the Collect button. Also used as the reference 'as of' date for the Not Resolved > 7 days computation below, since a review can be filed in retrospect and should not depend on the date it happens to be opened/saved."
-msgstr "Akhir pekan (atau periode lain) yang dicakup tinjauan ini, biasanya hari Jumat saat rapat tinjauan diadakan. Insiden Sekolah dengan Tanggal Insiden pada atau sebelum tanggal ini dapat ditarik oleh tombol Kumpulkan. Juga digunakan sebagai tanggal acuan 'per tanggal' untuk perhitungan Belum Terselesaikan > 7 hari di bawah, karena tinjauan dapat diajukan secara retrospektif dan tidak boleh bergantung pada tanggal saat tinjauan dibuka/disimpan."
+msgid ""
+"End of the week (or other period) this review covers, normally the Friday "
+"the review meeting is held on. School Incidents with an Incident Date on or "
+"before this date are eligible to be pulled in by the Collect button. Also "
+"used as the reference 'as of' date for the Not Resolved > 7 days computation "
+"below, since a review can be filed in retrospect and should not depend on "
+"the date it happens to be opened/saved."
+msgstr ""
+"Akhir pekan (atau periode lain) yang dicakup tinjauan ini, biasanya hari "
+"Jumat saat rapat tinjauan diadakan. Insiden Sekolah dengan Tanggal Insiden "
+"pada atau sebelum tanggal ini dapat ditarik oleh tombol Kumpulkan. Juga "
+"digunakan sebagai tanggal acuan 'per tanggal' untuk perhitungan Belum "
+"Terselesaikan > 7 hari di bawah, karena tinjauan dapat diajukan secara "
+"retrospektif dan tidak boleh bergantung pada tanggal saat tinjauan dibuka/"
+"disimpan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident__enrollment_id
@@ -833,8 +971,16 @@ msgstr "Konteks Evaluasi"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__escalation_criteria_ids
-msgid "Explicit criteria (Bab 8.7 of the School Guideline) selected as the justification for the most recent escalation of this case to a higher handling tier. Escalation is never automatic: at least one matching criterion must be selected here before the case can move up a tier."
-msgstr "Kriteria eksplisit (Bab 8.7 Panduan Sekolah) yang dipilih sebagai pembenaran eskalasi terakhir kasus ini ke tingkat penanganan yang lebih tinggi. Eskalasi tidak pernah otomatis: setidaknya satu kriteria yang sesuai harus dipilih di sini sebelum kasus dapat naik tingkat."
+msgid ""
+"Explicit criteria (Bab 8.7 of the School Guideline) selected as the "
+"justification for the most recent escalation of this case to a higher "
+"handling tier. Escalation is never automatic: at least one matching "
+"criterion must be selected here before the case can move up a tier."
+msgstr ""
+"Kriteria eksplisit (Bab 8.7 Panduan Sekolah) yang dipilih sebagai pembenaran "
+"eskalasi terakhir kasus ini ke tingkat penanganan yang lebih tinggi. "
+"Eskalasi tidak pernah otomatis: setidaknya satu kriteria yang sesuai harus "
+"dipilih di sini sebelum kasus dapat naik tingkat."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_incident__contact_method__face_to_face
@@ -909,19 +1055,42 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr "Ikon Font Awesome, misalnya fa-tasks"
 
 #. module: ssi_school_incident
+#: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__note
+#: model:ir.model.fields,help:ssi_school_incident.field_school_incident__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__subject_note
-msgid "Free-text context for this alert, e.g. which subject(s) are below the passing grade. Also used as part of the auto-generated description when an Incident is created from this alert."
-msgstr "Konteks teks bebas untuk peringatan ini, mis. mata pelajaran mana yang berada di bawah nilai kelulusan. Juga digunakan sebagai bagian dari deskripsi yang dibuat otomatis saat Insiden dibuat dari peringatan ini."
+msgid ""
+"Free-text context for this alert, e.g. which subject(s) are below the "
+"passing grade. Also used as part of the auto-generated description when an "
+"Incident is created from this alert."
+msgstr ""
+"Konteks teks bebas untuk peringatan ini, mis. mata pelajaran mana yang "
+"berada di bawah nilai kelulusan. Juga digunakan sebagai bagian dari "
+"deskripsi yang dibuat otomatis saat Insiden dibuat dari peringatan ini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert_level__sla_text
-msgid "Free-text description of the service-level agreement that applies once this level triggers, e.g. how soon the parent must be contacted or a meeting must be scheduled."
-msgstr "Deskripsi teks bebas tentang perjanjian tingkat layanan yang berlaku begitu tingkat ini terpicu, mis. seberapa cepat orang tua harus dihubungi atau pertemuan harus dijadwalkan."
+msgid ""
+"Free-text description of the service-level agreement that applies once this "
+"level triggers, e.g. how soon the parent must be contacted or a meeting must "
+"be scheduled."
+msgstr ""
+"Deskripsi teks bebas tentang perjanjian tingkat layanan yang berlaku begitu "
+"tingkat ini terpicu, mis. seberapa cepat orang tua harus dihubungi atau "
+"pertemuan harus dijadwalkan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__note
-msgid "Free-text minutes or follow-up notes from this Weekly Case Review meeting."
-msgstr "Notulen atau catatan tindak lanjut teks bebas dari rapat Tinjauan Kasus Mingguan ini."
+msgid ""
+"Free-text minutes or follow-up notes from this Weekly Case Review meeting."
+msgstr ""
+"Notulen atau catatan tindak lanjut teks bebas dari rapat Tinjauan Kasus "
+"Mingguan ini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__grade_class_id
@@ -963,12 +1132,14 @@ msgstr "Tingkat Penanganan"
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_escalation_criteria__target_level
 msgid "Handling tier the case must be escalated to when this criterion is met."
-msgstr "Tingkat penanganan tujuan eskalasi kasus ketika kriteria ini terpenuhi."
+msgstr ""
+"Tingkat penanganan tujuan eskalasi kasus ketika kriteria ini terpenuhi."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__escalated_to_level
 msgid "Handling tier this case was moved to by its most recent escalation."
-msgstr "Tingkat penanganan tempat kasus ini dipindahkan oleh eskalasi terakhirnya."
+msgstr ""
+"Tingkat penanganan tempat kasus ini dipindahkan oleh eskalasi terakhirnya."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_weekly_review__chk_health_summary_available
@@ -982,8 +1153,16 @@ msgstr "Terkait Kesehatan"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__parent_contact_ids
-msgid "History of every contact made with the parent/guardian for this case (WhatsApp, phone call, face-to-face meeting, etc.), following the Empathy -> Facts -> Solution communication framework. The earliest entry here automatically updates the First Contact Date field above."
-msgstr "Riwayat setiap kontak dengan orang tua/wali untuk kasus ini (WhatsApp, panggilan telepon, pertemuan tatap muka, dll.), mengikuti kerangka komunikasi Empati -> Fakta -> Solusi. Entri paling awal di sini otomatis memperbarui bidang Tanggal Kontak Pertama di atas."
+msgid ""
+"History of every contact made with the parent/guardian for this case "
+"(WhatsApp, phone call, face-to-face meeting, etc.), following the Empathy -> "
+"Facts -> Solution communication framework. The earliest entry here "
+"automatically updates the First Contact Date field above."
+msgstr ""
+"Riwayat setiap kontak dengan orang tua/wali untuk kasus ini (WhatsApp, "
+"panggilan telepon, pertemuan tatap muka, dll.), mengikuti kerangka "
+"komunikasi Empati -> Fakta -> Solusi. Entri paling awal di sini otomatis "
+"memperbarui bidang Tanggal Kontak Pertama di atas."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_escalate_incident__id
@@ -1167,13 +1346,27 @@ msgstr "Terakhir Diperbarui pada"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__first_contact_deadline
-msgid "Latest date/time by which the assigned handler must make first contact with the parties involved, computed from the Incident Date plus the applicable First Contact SLA (taken from the Incident Type, or from the per-tier default when the Incident Type does not define one)."
-msgstr "Tanggal/waktu terakhir penangan yang ditugaskan harus melakukan kontak pertama dengan pihak-pihak yang terlibat, dihitung dari Tanggal Insiden ditambah SLA Kontak Pertama yang berlaku (diambil dari Jenis Insiden, atau dari default per tingkat bila Jenis Insiden tidak menentukannya)."
+msgid ""
+"Latest date/time by which the assigned handler must make first contact with "
+"the parties involved, computed from the Incident Date plus the applicable "
+"First Contact SLA (taken from the Incident Type, or from the per-tier "
+"default when the Incident Type does not define one)."
+msgstr ""
+"Tanggal/waktu terakhir penangan yang ditugaskan harus melakukan kontak "
+"pertama dengan pihak-pihak yang terlibat, dihitung dari Tanggal Insiden "
+"ditambah SLA Kontak Pertama yang berlaku (diambil dari Jenis Insiden, atau "
+"dari default per tingkat bila Jenis Insiden tidak menentukannya)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__resolution_deadline
-msgid "Latest date/time by which this case must be resolved, computed from the Incident Date plus the applicable Resolution SLA for the assigned handling tier."
-msgstr "Tanggal/waktu terakhir kasus ini harus diselesaikan, dihitung dari Tanggal Insiden ditambah SLA Penyelesaian yang berlaku untuk tingkat penanganan yang ditugaskan."
+msgid ""
+"Latest date/time by which this case must be resolved, computed from the "
+"Incident Date plus the applicable Resolution SLA for the assigned handling "
+"tier."
+msgstr ""
+"Tanggal/waktu terakhir kasus ini harus diselesaikan, dihitung dari Tanggal "
+"Insiden ditambah SLA Penyelesaian yang berlaku untuk tingkat penanganan yang "
+"ditugaskan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_incident__contact_method__letter
@@ -1225,8 +1418,15 @@ msgstr ""
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_type__is_health
-msgid "Marks this incident type as health-related. Health-related incidents follow the separate Health Protocol SLA and escalation path defined outside this module, not the standard incident handling SLA configured here."
-msgstr "Menandai jenis insiden ini sebagai terkait kesehatan. Insiden terkait kesehatan mengikuti SLA Protokol Kesehatan dan jalur eskalasi terpisah yang didefinisikan di luar modul ini, bukan SLA penanganan insiden standar yang dikonfigurasi di sini."
+msgid ""
+"Marks this incident type as health-related. Health-related incidents follow "
+"the separate Health Protocol SLA and escalation path defined outside this "
+"module, not the standard incident handling SLA configured here."
+msgstr ""
+"Menandai jenis insiden ini sebagai terkait kesehatan. Insiden terkait "
+"kesehatan mengikuti SLA Protokol Kesehatan dan jalur eskalasi terpisah yang "
+"didefinisikan di luar modul ini, bukan SLA penanganan insiden standar yang "
+"dikonfigurasi di sini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_weekly_review__chk_master_log_updated
@@ -1273,8 +1473,14 @@ msgstr ""
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_type__first_contact_sla_hour
-msgid "Maximum number of hours allowed, from the moment an incident of this type is logged, before the assigned handler must make first contact with the parties involved."
-msgstr "Jumlah jam maksimum yang diizinkan, sejak insiden jenis ini dicatat, sebelum penangan yang ditugaskan harus melakukan kontak pertama dengan pihak-pihak yang terlibat."
+msgid ""
+"Maximum number of hours allowed, from the moment an incident of this type is "
+"logged, before the assigned handler must make first contact with the parties "
+"involved."
+msgstr ""
+"Jumlah jam maksimum yang diizinkan, sejak insiden jenis ini dicatat, sebelum "
+"penangan yang ditugaskan harus melakukan kontak pertama dengan pihak-pihak "
+"yang terlibat."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__message_has_error
@@ -1315,8 +1521,15 @@ msgstr "Nama"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert_level__action_guideline
-msgid "Narrative description of the action the school is required to take when this level triggers (the 'Tindakan Sekolah' column of Bab 8.3 of the School Guideline), e.g. who must be notified and what meeting or intervention must follow."
-msgstr "Deskripsi naratif tindakan yang wajib dilakukan sekolah ketika tingkat ini terpicu (kolom 'Tindakan Sekolah' pada Bab 8.3 Panduan Sekolah), mis. siapa yang harus diberi tahu dan pertemuan atau intervensi apa yang harus menyusul."
+msgid ""
+"Narrative description of the action the school is required to take when this "
+"level triggers (the 'Tindakan Sekolah' column of Bab 8.3 of the School "
+"Guideline), e.g. who must be notified and what meeting or intervention must "
+"follow."
+msgstr ""
+"Deskripsi naratif tindakan yang wajib dilakukan sekolah ketika tingkat ini "
+"terpicu (kolom 'Tindakan Sekolah' pada Bab 8.3 Panduan Sekolah), mis. siapa "
+"yang harus diberi tahu dan pertemuan atau intervensi apa yang harus menyusul."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_escalate_incident__escalation_reason
@@ -1325,8 +1538,14 @@ msgstr "Narasi/kronologi yang menjelaskan mengapa kasus ini dieskalasi."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__escalation_reason
-msgid "Narrative/chronology explaining why this case was escalated (Bab 8.8 of the School Guideline: what must be reported when a case moves to a higher handling tier)."
-msgstr "Narasi/kronologi yang menjelaskan mengapa kasus ini dieskalasi (Bab 8.8 Panduan Sekolah: apa yang wajib dilaporkan ketika kasus dipindahkan ke tingkat penanganan yang lebih tinggi)."
+msgid ""
+"Narrative/chronology explaining why this case was escalated (Bab 8.8 of the "
+"School Guideline: what must be reported when a case moves to a higher "
+"handling tier)."
+msgstr ""
+"Narasi/kronologi yang menjelaskan mengapa kasus ini dieskalasi (Bab 8.8 "
+"Panduan Sekolah: apa yang wajib dilaporkan ketika kasus dipindahkan ke "
+"tingkat penanganan yang lebih tinggi)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__need_validation
@@ -1414,18 +1633,44 @@ msgstr "Jumlah Tindakan"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__count_unresolved_over_7d
-msgid "Number of collected School Incidents that are still 'In Progress' or 'Not Resolved' (i.e. not yet Resolved and not yet Escalated) whose Incident Date is more than 7 days before Date End. Date End (not today's real date) is used as the 'as of' reference so a review filed in retrospect computes the same result it would have on the day it was held. Backs the 'cases Not Resolved for more than 7 days flagged' checklist item."
-msgstr "Jumlah Insiden Sekolah yang dikumpulkan yang masih 'Dalam Proses' atau 'Belum Terselesaikan' (yaitu belum Terselesaikan dan belum Dieskalasi) dengan Tanggal Insiden lebih dari 7 hari sebelum Tanggal Akhir. Tanggal Akhir (bukan tanggal sebenarnya hari ini) digunakan sebagai acuan 'per tanggal' agar tinjauan yang diajukan secara retrospektif menghasilkan hitungan yang sama seperti pada hari tinjauan diadakan. Mendukung butir daftar periksa 'kasus Belum Terselesaikan lebih dari 7 hari telah ditandai'."
+msgid ""
+"Number of collected School Incidents that are still 'In Progress' or 'Not "
+"Resolved' (i.e. not yet Resolved and not yet Escalated) whose Incident Date "
+"is more than 7 days before Date End. Date End (not today's real date) is "
+"used as the 'as of' reference so a review filed in retrospect computes the "
+"same result it would have on the day it was held. Backs the 'cases Not "
+"Resolved for more than 7 days flagged' checklist item."
+msgstr ""
+"Jumlah Insiden Sekolah yang dikumpulkan yang masih 'Dalam Proses' atau "
+"'Belum Terselesaikan' (yaitu belum Terselesaikan dan belum Dieskalasi) "
+"dengan Tanggal Insiden lebih dari 7 hari sebelum Tanggal Akhir. Tanggal "
+"Akhir (bukan tanggal sebenarnya hari ini) digunakan sebagai acuan 'per "
+"tanggal' agar tinjauan yang diajukan secara retrospektif menghasilkan "
+"hitungan yang sama seperti pada hari tinjauan diadakan. Mendukung butir "
+"daftar periksa 'kasus Belum Terselesaikan lebih dari 7 hari telah ditandai'."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__count_overdue
-msgid "Number of collected School Incidents whose Overdue flag (is_overdue, either on First Contact or on Resolution SLA) is currently set. Backs the 'SLA-breaching cases identified' checklist item."
-msgstr "Jumlah Insiden Sekolah yang dikumpulkan yang penanda Terlambatnya (is_overdue, baik pada Kontak Pertama maupun SLA Penyelesaian) saat ini aktif. Mendukung butir daftar periksa 'kasus pelanggar SLA telah diidentifikasi'."
+msgid ""
+"Number of collected School Incidents whose Overdue flag (is_overdue, either "
+"on First Contact or on Resolution SLA) is currently set. Backs the 'SLA-"
+"breaching cases identified' checklist item."
+msgstr ""
+"Jumlah Insiden Sekolah yang dikumpulkan yang penanda Terlambatnya "
+"(is_overdue, baik pada Kontak Pertama maupun SLA Penyelesaian) saat ini "
+"aktif. Mendukung butir daftar periksa 'kasus pelanggar SLA telah "
+"diidentifikasi'."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__count_escalated
-msgid "Number of collected School Incidents whose Resolution Status is 'Escalated'. Used as supporting evidence for the Agenda 5 escalation-criteria compliance audit checklist item."
-msgstr "Jumlah Insiden Sekolah yang dikumpulkan yang Status Penyelesaiannya 'Dieskalasi'. Digunakan sebagai bukti pendukung untuk butir daftar periksa audit kepatuhan kriteria eskalasi Agenda 5."
+msgid ""
+"Number of collected School Incidents whose Resolution Status is 'Escalated'. "
+"Used as supporting evidence for the Agenda 5 escalation-criteria compliance "
+"audit checklist item."
+msgstr ""
+"Jumlah Insiden Sekolah yang dikumpulkan yang Status Penyelesaiannya "
+"'Dieskalasi'. Digunakan sebagai bukti pendukung untuk butir daftar periksa "
+"audit kepatuhan kriteria eskalasi Agenda 5."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__message_has_error_counter
@@ -1479,13 +1724,30 @@ msgstr "Petugas (Konselor/Wakil Kepala Sekolah)"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__description
-msgid "One-sentence description of what happened (Master Log column E, the WHAT element)."
-msgstr "Deskripsi satu kalimat tentang apa yang terjadi (kolom E Master Log, elemen APA)."
+msgid ""
+"One-sentence description of what happened (Master Log column E, the WHAT "
+"element)."
+msgstr ""
+"Deskripsi satu kalimat tentang apa yang terjadi (kolom E Master Log, elemen "
+"APA)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__evaluation_context
-msgid "Optional Python source, evaluated the same way as the Academic Alert Level's Python Code (safe_eval), used to seed extra local variables BEFORE the level rules run. This is how the actual grade-reading numbers get into the evaluation without this module hard-coding any grade formula: write plain assignments here, e.g. 'trigger_count = 3', and reference 'trigger_count' (or whatever name chosen) from the Academic Alert Level's Python Code."
-msgstr "Kode sumber Python opsional, dievaluasi dengan cara yang sama seperti Kode Python pada Tingkat Peringatan Akademik (safe_eval), yang digunakan untuk menyemai variabel lokal tambahan SEBELUM aturan tingkat dijalankan. Dengan cara inilah angka pembacaan nilai yang sebenarnya masuk ke dalam evaluasi tanpa modul ini menanamkan rumus nilai apa pun: tulis penugasan sederhana di sini, mis. 'trigger_count = 3', dan rujuk 'trigger_count' (atau nama lain yang dipilih) dari Kode Python pada Tingkat Peringatan Akademik."
+msgid ""
+"Optional Python source, evaluated the same way as the Academic Alert Level's "
+"Python Code (safe_eval), used to seed extra local variables BEFORE the level "
+"rules run. This is how the actual grade-reading numbers get into the "
+"evaluation without this module hard-coding any grade formula: write plain "
+"assignments here, e.g. 'trigger_count = 3', and reference 'trigger_count' "
+"(or whatever name chosen) from the Academic Alert Level's Python Code."
+msgstr ""
+"Kode sumber Python opsional, dievaluasi dengan cara yang sama seperti Kode "
+"Python pada Tingkat Peringatan Akademik (safe_eval), yang digunakan untuk "
+"menyemai variabel lokal tambahan SEBELUM aturan tingkat dijalankan. Dengan "
+"cara inilah angka pembacaan nilai yang sebenarnya masuk ke dalam evaluasi "
+"tanpa modul ini menanamkan rumus nilai apa pun: tulis penugasan sederhana di "
+"sini, mis. 'trigger_count = 3', dan rujuk 'trigger_count' (atau nama lain "
+"yang dipilih) dari Kode Python pada Tingkat Peringatan Akademik."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_academic_alert_level__color__orange
@@ -1499,8 +1761,20 @@ msgstr "Oranye - Peringatan Serius"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__resolution_status
-msgid "Outcome of this case from the parent/guardian's side, as distinct from the document workflow state above (Lampiran 4 of the School Guideline). Resolved - Satisfied/Unsatisfied = the case is closed and the parent's satisfaction has been recorded, In Progress = still being handled, Not Resolved = handling concluded without resolving the case, Escalated = moved to a higher handling tier (the escalation transition itself is implemented separately)."
-msgstr "Hasil kasus ini dari sisi orang tua/wali, yang berbeda dari status alur kerja dokumen di atas (Lampiran 4 Panduan Sekolah). Terselesaikan - Puas/Tidak Puas = kasus ditutup dan kepuasan orang tua telah dicatat, Dalam Proses = masih ditangani, Belum Terselesaikan = penanganan berakhir tanpa menyelesaikan kasus, Dieskalasi = dipindahkan ke tingkat penanganan yang lebih tinggi (transisi eskalasinya sendiri diimplementasikan terpisah)."
+msgid ""
+"Outcome of this case from the parent/guardian's side, as distinct from the "
+"document workflow state above (Lampiran 4 of the School Guideline). Resolved "
+"- Satisfied/Unsatisfied = the case is closed and the parent's satisfaction "
+"has been recorded, In Progress = still being handled, Not Resolved = "
+"handling concluded without resolving the case, Escalated = moved to a higher "
+"handling tier (the escalation transition itself is implemented separately)."
+msgstr ""
+"Hasil kasus ini dari sisi orang tua/wali, yang berbeda dari status alur "
+"kerja dokumen di atas (Lampiran 4 Panduan Sekolah). Terselesaikan - Puas/"
+"Tidak Puas = kasus ditutup dan kepuasan orang tua telah dicatat, Dalam "
+"Proses = masih ditangani, Belum Terselesaikan = penanganan berakhir tanpa "
+"menyelesaikan kasus, Dieskalasi = dipindahkan ke tingkat penanganan yang "
+"lebih tinggi (transisi eskalasinya sendiri diimplementasikan terpisah)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident__is_overdue
@@ -1532,6 +1806,18 @@ msgid "Parent/Guardian Contact"
 msgstr "Kontak Orang Tua/Wali"
 
 #. module: ssi_school_incident
+#: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__company_partner_id
+#: model:ir.model.fields,help:ssi_school_incident.field_school_incident__company_partner_id
+#: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_school_incident
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_incident__contact_method__phone
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_incident_parent_contact__contact_method__phone
 msgid "Phone"
@@ -1546,23 +1832,52 @@ msgstr "Templat Kebijakan"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__create_incident_ok
-msgid "Policy that determines whether a School Incident can be created from this alert, taking into account the current document state and the user's group, as configured in the Policy Template. Business rule enforcement (Orange/Red only) is separate and always applied regardless of this policy."
-msgstr "Kebijakan yang menentukan apakah Insiden Sekolah dapat dibuat dari peringatan ini, dengan memperhitungkan status dokumen saat ini dan grup pengguna, sebagaimana dikonfigurasi pada Templat Kebijakan. Penegakan aturan bisnis (hanya Oranye/Merah) terpisah dan selalu diterapkan terlepas dari kebijakan ini."
+msgid ""
+"Policy that determines whether a School Incident can be created from this "
+"alert, taking into account the current document state and the user's group, "
+"as configured in the Policy Template. Business rule enforcement (Orange/Red "
+"only) is separate and always applied regardless of this policy."
+msgstr ""
+"Kebijakan yang menentukan apakah Insiden Sekolah dapat dibuat dari "
+"peringatan ini, dengan memperhitungkan status dokumen saat ini dan grup "
+"pengguna, sebagaimana dikonfigurasi pada Templat Kebijakan. Penegakan aturan "
+"bisnis (hanya Oranye/Merah) terpisah dan selalu diterapkan terlepas dari "
+"kebijakan ini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__collect_ok
-msgid "Policy that determines whether the Incidents list can be (re)collected via the Collect button, taking into account the current document state and the user's group, as configured in the Policy Template."
-msgstr "Kebijakan yang menentukan apakah daftar Insiden dapat dikumpulkan (ulang) melalui tombol Kumpulkan, dengan memperhitungkan status dokumen saat ini dan grup pengguna, sebagaimana dikonfigurasi pada Templat Kebijakan."
+msgid ""
+"Policy that determines whether the Incidents list can be (re)collected via "
+"the Collect button, taking into account the current document state and the "
+"user's group, as configured in the Policy Template."
+msgstr ""
+"Kebijakan yang menentukan apakah daftar Insiden dapat dikumpulkan (ulang) "
+"melalui tombol Kumpulkan, dengan memperhitungkan status dokumen saat ini dan "
+"grup pengguna, sebagaimana dikonfigurasi pada Templat Kebijakan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__evaluate_ok
-msgid "Policy that determines whether this alert can be evaluated against the configured Academic Alert Levels, taking into account the current document state and the user's group, as configured in the Policy Template."
-msgstr "Kebijakan yang menentukan apakah peringatan ini dapat dievaluasi terhadap Tingkat Peringatan Akademik yang dikonfigurasi, dengan memperhitungkan status dokumen saat ini dan grup pengguna, sebagaimana dikonfigurasi pada Templat Kebijakan."
+msgid ""
+"Policy that determines whether this alert can be evaluated against the "
+"configured Academic Alert Levels, taking into account the current document "
+"state and the user's group, as configured in the Policy Template."
+msgstr ""
+"Kebijakan yang menentukan apakah peringatan ini dapat dievaluasi terhadap "
+"Tingkat Peringatan Akademik yang dikonfigurasi, dengan memperhitungkan "
+"status dokumen saat ini dan grup pengguna, sebagaimana dikonfigurasi pada "
+"Templat Kebijakan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__escalate_ok
-msgid "Policy that determines whether this case can be escalated to a higher handling tier (via the Escalate wizard), taking into account the current document state and the user's group, as configured in the Policy Template."
-msgstr "Kebijakan yang menentukan apakah kasus ini dapat dieskalasi ke tingkat penanganan yang lebih tinggi (melalui wizard Eskalasi), dengan memperhitungkan status dokumen saat ini dan grup pengguna, sebagaimana dikonfigurasi pada Templat Kebijakan."
+msgid ""
+"Policy that determines whether this case can be escalated to a higher "
+"handling tier (via the Escalate wizard), taking into account the current "
+"document state and the user's group, as configured in the Policy Template."
+msgstr ""
+"Kebijakan yang menentukan apakah kasus ini dapat dieskalasi ke tingkat "
+"penanganan yang lebih tinggi (melalui wizard Eskalasi), dengan "
+"memperhitungkan status dokumen saat ini dan grup pengguna, sebagaimana "
+"dikonfigurasi pada Templat Kebijakan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert_level__python_code
@@ -1571,8 +1886,19 @@ msgstr "Kode Python"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert_level__python_code
-msgid "Python source evaluated with safe_eval against the localdict supplied by the School Academic Alert being evaluated (student, subject note, and any extra variables seeded by that alert's Evaluation Context). Must set a boolean local variable named 'result' that decides whether this level is triggered. Example: result = trigger_count >= 2"
-msgstr "Kode sumber Python yang dievaluasi dengan safe_eval terhadap localdict yang disediakan oleh Peringatan Akademik Sekolah yang sedang dievaluasi (siswa, catatan mata pelajaran, dan variabel tambahan apa pun yang disemai oleh Konteks Evaluasi peringatan tersebut). Harus menetapkan variabel lokal boolean bernama 'result' yang menentukan apakah tingkat ini terpicu. Contoh: result = trigger_count >= 2"
+msgid ""
+"Python source evaluated with safe_eval against the localdict supplied by the "
+"School Academic Alert being evaluated (student, subject note, and any extra "
+"variables seeded by that alert's Evaluation Context). Must set a boolean "
+"local variable named 'result' that decides whether this level is triggered. "
+"Example: result = trigger_count >= 2"
+msgstr ""
+"Kode sumber Python yang dievaluasi dengan safe_eval terhadap localdict yang "
+"disediakan oleh Peringatan Akademik Sekolah yang sedang dievaluasi (siswa, "
+"catatan mata pelajaran, dan variabel tambahan apa pun yang disemai oleh "
+"Konteks Evaluasi peringatan tersebut). Harus menetapkan variabel lokal "
+"boolean bernama 'result' yang menentukan apakah tingkat ini terpicu. Contoh: "
+"result = trigger_count >= 2"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_academic_alert_level__color__red
@@ -1668,7 +1994,8 @@ msgid ""
 msgstr ""
 "Kebijakan mulai ulang persetujuan\n"
 "\n"
-"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang Persetujuan'"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang "
+"Persetujuan'"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__restart_ok
@@ -1734,18 +2061,41 @@ msgstr "Tinjauan Mingguan Insiden Sekolah"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__incident_id
-msgid "School Incident created from this alert via the Create Incident button. Only ever set for Orange/Red alerts."
-msgstr "Insiden Sekolah yang dibuat dari peringatan ini melalui tombol Buat Insiden. Hanya pernah diisi untuk peringatan Oranye/Merah."
+msgid ""
+"School Incident created from this alert via the Create Incident button. Only "
+"ever set for Orange/Red alerts."
+msgstr ""
+"Insiden Sekolah yang dibuat dari peringatan ini melalui tombol Buat Insiden. "
+"Hanya pernah diisi untuk peringatan Oranye/Merah."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__incident_ids
-msgid "School Incident records included in this review. Never editable directly: populated only by the Collect button (action_collect_incidents), which re-runs the Date Start/Date End/School criteria and replaces the whole list. This keeps the review from being coupled to incident management itself -- it only ever reads/references incidents, never creates, edits, or cancels them."
-msgstr "Catatan Insiden Sekolah yang disertakan dalam tinjauan ini. Tidak pernah dapat diubah langsung: hanya diisi oleh tombol Kumpulkan (action_collect_incidents), yang menjalankan ulang kriteria Tanggal Mulai/Tanggal Akhir/Sekolah dan mengganti seluruh daftar. Hal ini menjaga agar tinjauan tidak terikat pada pengelolaan insiden itu sendiri -- tinjauan hanya membaca/merujuk insiden, tidak pernah membuat, mengubah, atau membatalkannya."
+msgid ""
+"School Incident records included in this review. Never editable directly: "
+"populated only by the Collect button (action_collect_incidents), which re-"
+"runs the Date Start/Date End/School criteria and replaces the whole list. "
+"This keeps the review from being coupled to incident management itself -- it "
+"only ever reads/references incidents, never creates, edits, or cancels them."
+msgstr ""
+"Catatan Insiden Sekolah yang disertakan dalam tinjauan ini. Tidak pernah "
+"dapat diubah langsung: hanya diisi oleh tombol Kumpulkan "
+"(action_collect_incidents), yang menjalankan ulang kriteria Tanggal Mulai/"
+"Tanggal Akhir/Sekolah dan mengganti seluruh daftar. Hal ini menjaga agar "
+"tinjauan tidak terikat pada pengelolaan insiden itu sendiri -- tinjauan "
+"hanya membaca/merujuk insiden, tidak pernah membuat, mengubah, atau "
+"membatalkannya."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__school_id
-msgid "School/unit this Weekly Case Review is scoped to. Used by the Collect button to only pull in School Incidents whose Student belongs to this School. Leave empty to review all Schools/units together."
-msgstr "Sekolah/unit yang menjadi cakupan Tinjauan Kasus Mingguan ini. Digunakan oleh tombol Kumpulkan untuk hanya menarik Insiden Sekolah yang Siswanya termasuk dalam Sekolah ini. Biarkan kosong untuk meninjau semua Sekolah/unit sekaligus."
+msgid ""
+"School/unit this Weekly Case Review is scoped to. Used by the Collect button "
+"to only pull in School Incidents whose Student belongs to this School. Leave "
+"empty to review all Schools/units together."
+msgstr ""
+"Sekolah/unit yang menjadi cakupan Tinjauan Kasus Mingguan ini. Digunakan "
+"oleh tombol Kumpulkan untuk hanya menarik Insiden Sekolah yang Siswanya "
+"termasuk dalam Sekolah ini. Biarkan kosong untuk meninjau semua Sekolah/unit "
+"sekaligus."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert_level__sequence
@@ -1760,13 +2110,28 @@ msgstr "Tingkat Keparahan"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert_level__sequence
-msgid "Severity ordering, NOT display ordering: higher value means a MORE severe level, and levels are evaluated from the highest sequence down to the lowest so the most severe rule is always checked first. The first level whose Python Code triggers wins (e.g. Red=30, Orange=20, Yellow=10)."
-msgstr "Urutan tingkat keparahan, BUKAN urutan tampilan: nilai yang lebih tinggi berarti tingkat yang LEBIH parah, dan tingkat dievaluasi dari urutan tertinggi ke terendah sehingga aturan paling parah selalu diperiksa lebih dahulu. Tingkat pertama yang Kode Python-nya terpicu akan menang (mis. Merah=30, Oranye=20, Kuning=10)."
+msgid ""
+"Severity ordering, NOT display ordering: higher value means a MORE severe "
+"level, and levels are evaluated from the highest sequence down to the lowest "
+"so the most severe rule is always checked first. The first level whose "
+"Python Code triggers wins (e.g. Red=30, Orange=20, Yellow=10)."
+msgstr ""
+"Urutan tingkat keparahan, BUKAN urutan tampilan: nilai yang lebih tinggi "
+"berarti tingkat yang LEBIH parah, dan tingkat dievaluasi dari urutan "
+"tertinggi ke terendah sehingga aturan paling parah selalu diperiksa lebih "
+"dahulu. Tingkat pertama yang Kode Python-nya terpicu akan menang (mis. "
+"Merah=30, Oranye=20, Kuning=10)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__date_start
-msgid "Start of the week (or other period) this review covers. School Incidents with an Incident Date on or after this date are eligible to be pulled in by the Collect button."
-msgstr "Awal pekan (atau periode lain) yang dicakup tinjauan ini. Insiden Sekolah dengan Tanggal Insiden pada atau setelah tanggal ini dapat ditarik oleh tombol Kumpulkan."
+msgid ""
+"Start of the week (or other period) this review covers. School Incidents "
+"with an Incident Date on or after this date are eligible to be pulled in by "
+"the Collect button."
+msgstr ""
+"Awal pekan (atau periode lain) yang dicakup tinjauan ini. Insiden Sekolah "
+"dengan Tanggal Insiden pada atau setelah tanggal ini dapat ditarik oleh "
+"tombol Kumpulkan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__open_ok
@@ -1825,8 +2190,19 @@ msgstr "Ringkasan"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_parent_contact__summary
-msgid "Summary of what was communicated during this contact. Structure the note using the Empathy -> Facts -> Solution framework from the School Incident & Parent Complaint Handling Guideline: first acknowledge the parent's feelings (Empathy), then state the confirmed facts of the case (Facts), then describe the concrete resolution or next step offered (Solution)."
-msgstr "Ringkasan hal yang dikomunikasikan selama kontak ini. Susun catatan menggunakan kerangka Empati -> Fakta -> Solusi dari Panduan Penanganan Insiden & Keluhan Orang Tua Sekolah: pertama akui perasaan orang tua (Empati), lalu sampaikan fakta kasus yang telah dikonfirmasi (Fakta), kemudian jelaskan penyelesaian atau langkah berikutnya yang konkret yang ditawarkan (Solusi)."
+msgid ""
+"Summary of what was communicated during this contact. Structure the note "
+"using the Empathy -> Facts -> Solution framework from the School Incident & "
+"Parent Complaint Handling Guideline: first acknowledge the parent's feelings "
+"(Empathy), then state the confirmed facts of the case (Facts), then describe "
+"the concrete resolution or next step offered (Solution)."
+msgstr ""
+"Ringkasan hal yang dikomunikasikan selama kontak ini. Susun catatan "
+"menggunakan kerangka Empati -> Fakta -> Solusi dari Panduan Penanganan "
+"Insiden & Keluhan Orang Tua Sekolah: pertama akui perasaan orang tua "
+"(Empati), lalu sampaikan fakta kasus yang telah dikonfirmasi (Fakta), "
+"kemudian jelaskan penyelesaian atau langkah berikutnya yang konkret yang "
+"ditawarkan (Solusi)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_escalate_incident__target_level
@@ -1837,13 +2213,21 @@ msgstr "Tingkat Tujuan"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__incident_type_id
-msgid "The category/type of incident or parent complaint being logged (Master Log column D)."
-msgstr "Kategori/jenis insiden atau keluhan orang tua yang dicatat (kolom D Master Log)."
+msgid ""
+"The category/type of incident or parent complaint being logged (Master Log "
+"column D)."
+msgstr ""
+"Kategori/jenis insiden atau keluhan orang tua yang dicatat (kolom D Master "
+"Log)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__contact_method
-msgid "The channel used to make first contact with the parties involved in this case (Master Log column I)."
-msgstr "Saluran yang digunakan untuk melakukan kontak pertama dengan pihak-pihak yang terlibat dalam kasus ini (kolom I Master Log)."
+msgid ""
+"The channel used to make first contact with the parties involved in this "
+"case (Master Log column I)."
+msgstr ""
+"Saluran yang digunakan untuk melakukan kontak pertama dengan pihak-pihak "
+"yang terlibat dalam kasus ini (kolom I Master Log)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_parent_contact__contact_method
@@ -1852,18 +2236,31 @@ msgstr "Saluran yang digunakan untuk melakukan kontak ini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__date_incident
-msgid "The date the incident or parent complaint case occurred (Master Log column A)."
-msgstr "Tanggal kasus insiden atau keluhan orang tua terjadi (kolom A Master Log)."
+msgid ""
+"The date the incident or parent complaint case occurred (Master Log column "
+"A)."
+msgstr ""
+"Tanggal kasus insiden atau keluhan orang tua terjadi (kolom A Master Log)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__date_alert
-msgid "The date this academic warning check is being performed for the student. Used as the sequence date field when a document number is generated."
-msgstr "Tanggal pemeriksaan peringatan akademik ini dilakukan untuk siswa. Digunakan sebagai bidang tanggal urutan saat nomor dokumen dibuat."
+msgid ""
+"The date this academic warning check is being performed for the student. "
+"Used as the sequence date field when a document number is generated."
+msgstr ""
+"Tanggal pemeriksaan peringatan akademik ini dilakukan untuk siswa. Digunakan "
+"sebagai bidang tanggal urutan saat nomor dokumen dibuat."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__handling_level
-msgid "The handling tier currently assigned to this case (Master Log column F). Automatically defaulted from the selected Incident Type, but can still be adjusted per case."
-msgstr "Tingkat penanganan yang saat ini ditugaskan untuk kasus ini (kolom F Master Log). Otomatis diisi default dari Jenis Insiden yang dipilih, tetapi tetap dapat disesuaikan per kasus."
+msgid ""
+"The handling tier currently assigned to this case (Master Log column F). "
+"Automatically defaulted from the selected Incident Type, but can still be "
+"adjusted per case."
+msgstr ""
+"Tingkat penanganan yang saat ini ditugaskan untuk kasus ini (kolom F Master "
+"Log). Otomatis diisi default dari Jenis Insiden yang dipilih, tetapi tetap "
+"dapat disesuaikan per kasus."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_escalate_incident__target_level
@@ -1882,18 +2279,35 @@ msgstr "Kasus insiden tempat entri log kontak orang tua ini berada."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__parent_partner_id
-msgid "The parent or guardian contact to be notified about this case. Automatically defaulted from the student's Father, Mother, or Guardian contact (in that order of preference) when the Student is selected, but can still be changed manually."
-msgstr "Kontak orang tua atau wali yang akan diberi tahu tentang kasus ini. Otomatis diisi default dari kontak Ayah, Ibu, atau Wali siswa (berurutan sesuai preferensi) saat Siswa dipilih, tetapi tetap dapat diubah secara manual."
+msgid ""
+"The parent or guardian contact to be notified about this case. Automatically "
+"defaulted from the student's Father, Mother, or Guardian contact (in that "
+"order of preference) when the Student is selected, but can still be changed "
+"manually."
+msgstr ""
+"Kontak orang tua atau wali yang akan diberi tahu tentang kasus ini. Otomatis "
+"diisi default dari kontak Ayah, Ibu, atau Wali siswa (berurutan sesuai "
+"preferensi) saat Siswa dipilih, tetapi tetap dapat diubah secara manual."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_parent_contact__parent_partner_id
-msgid "The parent or guardian contacted. Automatically defaulted from the incident's Parent/Guardian Contact when the Incident is selected, but can still be changed manually (e.g. when a different family member was reached)."
-msgstr "Orang tua atau wali yang dihubungi. Otomatis diisi default dari Kontak Orang Tua/Wali pada insiden saat Insiden dipilih, tetapi tetap dapat diubah secara manual (mis. saat anggota keluarga lain yang berhasil dihubungi)."
+msgid ""
+"The parent or guardian contacted. Automatically defaulted from the "
+"incident's Parent/Guardian Contact when the Incident is selected, but can "
+"still be changed manually (e.g. when a different family member was reached)."
+msgstr ""
+"Orang tua atau wali yang dihubungi. Otomatis diisi default dari Kontak Orang "
+"Tua/Wali pada insiden saat Insiden dipilih, tetapi tetap dapat diubah secara "
+"manual (mis. saat anggota keluarga lain yang berhasil dihubungi)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__handled_by_id
-msgid "The staff member responsible for handling this case (Master Log column J). Defaults to the user who logged the case."
-msgstr "Staf yang bertanggung jawab menangani kasus ini (kolom J Master Log). Default-nya pengguna yang mencatat kasus."
+msgid ""
+"The staff member responsible for handling this case (Master Log column J). "
+"Defaults to the user who logged the case."
+msgstr ""
+"Staf yang bertanggung jawab menangani kasus ini (kolom J Master Log). "
+"Default-nya pengguna yang mencatat kasus."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_parent_contact__contacted_by_id
@@ -1902,8 +2316,12 @@ msgstr "Staf yang melakukan kontak ini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__student_id
-msgid "The student involved in this incident case (Master Log column B/C, the WHO element)."
-msgstr "Siswa yang terlibat dalam kasus insiden ini (kolom B/C Master Log, elemen SIAPA)."
+msgid ""
+"The student involved in this incident case (Master Log column B/C, the WHO "
+"element)."
+msgstr ""
+"Siswa yang terlibat dalam kasus insiden ini (kolom B/C Master Log, elemen "
+"SIAPA)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__student_id
@@ -1912,18 +2330,28 @@ msgstr "Siswa yang kedudukan akademiknya dievaluasi."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__enrollment_id
-msgid "The student's active (open) enrollment, automatically populated when the Student is selected."
+msgid ""
+"The student's active (open) enrollment, automatically populated when the "
+"Student is selected."
 msgstr "Pendaftaran aktif (terbuka) siswa, otomatis diisi saat Siswa dipilih."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__grade_class_id
-msgid "The student's homeroom class at the time of the incident, automatically derived from the student's active enrollment."
-msgstr "Kelas wali siswa pada saat insiden, otomatis diturunkan dari pendaftaran aktif siswa."
+msgid ""
+"The student's homeroom class at the time of the incident, automatically "
+"derived from the student's active enrollment."
+msgstr ""
+"Kelas wali siswa pada saat insiden, otomatis diturunkan dari pendaftaran "
+"aktif siswa."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__grade_class_id
-msgid "The student's homeroom class at the time of this alert, automatically derived from the student's active enrollment when the Student is selected."
-msgstr "Kelas wali siswa pada saat peringatan ini, otomatis diturunkan dari pendaftaran aktif siswa saat Siswa dipilih."
+msgid ""
+"The student's homeroom class at the time of this alert, automatically "
+"derived from the student's active enrollment when the Student is selected."
+msgstr ""
+"Kelas wali siswa pada saat peringatan ini, otomatis diturunkan dari "
+"pendaftaran aktif siswa saat Siswa dipilih."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_incident__handling_level__1
@@ -1956,7 +2384,8 @@ msgstr "Total Insiden"
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__count_total
 msgid "Total number of School Incidents currently collected into this review."
-msgstr "Jumlah total Insiden Sekolah yang saat ini dikumpulkan ke dalam tinjauan ini."
+msgstr ""
+"Jumlah total Insiden Sekolah yang saat ini dikumpulkan ke dalam tinjauan ini."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__name
@@ -1969,16 +2398,19 @@ msgid ""
 "* Leave '/' to automatically generate number\n"
 "* Change '/' into any number/identifier to manually assign number.\n"
 "  Manual number assignment can be done in 'Draft' state\n"
-"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
 "* Transaction with number other than '/' can not be deleted."
 msgstr ""
 "Nomor transaksi/dokumen\n"
 "\n"
 "* Pengenal unik transaksi\n"
 "* Biarkan '/' untuk membuat nomor secara otomatis\n"
-"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara manual.\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara "
+"manual.\n"
 "  Penetapan nomor manual dapat dilakukan pada status 'Draf'\n"
-"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' yang dapat menetapkan nomor secara manual.\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' "
+"yang dapat menetapkan nomor secara manual.\n"
 "* Transaksi dengan nomor selain '/' tidak dapat dihapus."
 
 #. module: ssi_school_incident
@@ -1993,23 +2425,43 @@ msgstr "Aturan Pemicu"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident_parent_contact__is_first_contact
-msgid "True for the contact log entry with the earliest Contact Date & Time among all parent contact entries of the same incident; False for every other (later) entry."
-msgstr "Benar untuk entri log kontak dengan Tanggal & Waktu Kontak paling awal di antara semua entri kontak orang tua pada insiden yang sama; Salah untuk setiap entri lainnya (yang lebih akhir)."
+msgid ""
+"True for the contact log entry with the earliest Contact Date & Time among "
+"all parent contact entries of the same incident; False for every other "
+"(later) entry."
+msgstr ""
+"Benar untuk entri log kontak dengan Tanggal & Waktu Kontak paling awal di "
+"antara semua entri kontak orang tua pada insiden yang sama; Salah untuk "
+"setiap entri lainnya (yang lebih akhir)."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__is_first_contact_overdue
-msgid "True when no First Contact Date has been recorded yet and the current date/time is past the First Contact Deadline."
-msgstr "Benar bila belum ada Tanggal Kontak Pertama yang tercatat dan tanggal/waktu saat ini telah melewati Batas Waktu Kontak Pertama."
+msgid ""
+"True when no First Contact Date has been recorded yet and the current date/"
+"time is past the First Contact Deadline."
+msgstr ""
+"Benar bila belum ada Tanggal Kontak Pertama yang tercatat dan tanggal/waktu "
+"saat ini telah melewati Batas Waktu Kontak Pertama."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__is_resolution_overdue
-msgid "True when the case has not reached a Resolved outcome yet and the current date/time is past the Resolution Deadline."
-msgstr "Benar bila kasus belum mencapai hasil Terselesaikan dan tanggal/waktu saat ini telah melewati Batas Waktu Penyelesaian."
+msgid ""
+"True when the case has not reached a Resolved outcome yet and the current "
+"date/time is past the Resolution Deadline."
+msgstr ""
+"Benar bila kasus belum mencapai hasil Terselesaikan dan tanggal/waktu saat "
+"ini telah melewati Batas Waktu Penyelesaian."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__is_overdue
-msgid "True when this case is overdue on either its First Contact or its Resolution SLA. Stored so it can be used in list view decorations and in search filters/group-by."
-msgstr "Benar bila kasus ini terlambat pada SLA Kontak Pertama atau SLA Penyelesaiannya. Disimpan agar dapat digunakan pada dekorasi tampilan daftar serta filter pencarian/pengelompokan."
+msgid ""
+"True when this case is overdue on either its First Contact or its Resolution "
+"SLA. Stored so it can be used in list view decorations and in search filters/"
+"group-by."
+msgstr ""
+"Benar bila kasus ini terlambat pada SLA Kontak Pertama atau SLA "
+"Penyelesaiannya. Disimpan agar dapat digunakan pada dekorasi tampilan daftar "
+"serta filter pencarian/pengelompokan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__activity_exception_decoration
@@ -2074,7 +2526,8 @@ msgid ""
 msgstr ""
 "Pengguna yang bertanggung jawab memeriksa dokumen\n"
 "\n"
-"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan penyetuju"
+"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan "
+"penyetuju"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_incident__escalated_by_id
@@ -2089,19 +2542,45 @@ msgid "Users that can approve/reject document"
 msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
 
 #. module: ssi_school_incident
+#: model:res.groups,name:ssi_school_incident.school_incident_validator_group
+#, fuzzy
+#| msgid "Need Validation"
+msgid "Validator"
+msgstr "Perlu Validasi"
+
+#. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_escalation_criteria__verification_method
 msgid "Verification Method"
 msgstr "Metode Verifikasi"
 
 #. module: ssi_school_incident
+#: model:res.groups,name:ssi_school_incident.school_incident_viewer_group
+#, fuzzy
+#| msgid "Reviewer"
+msgid "Viewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__color
-msgid "Warning color of the triggered Alert Level, kept in sync for use in list view decorations and search filters/group-by."
-msgstr "Warna peringatan dari Tingkat Peringatan yang terpicu, disinkronkan untuk digunakan pada dekorasi tampilan daftar serta filter pencarian/pengelompokan."
+msgid ""
+"Warning color of the triggered Alert Level, kept in sync for use in list "
+"view decorations and search filters/group-by."
+msgstr ""
+"Warna peringatan dari Tingkat Peringatan yang terpicu, disinkronkan untuk "
+"digunakan pada dekorasi tampilan daftar serta filter pencarian/pengelompokan."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert_level__color
-msgid "Warning color of this level in the Three-Color Academic Warning System (Bab 8.3 of the School Guideline): Yellow = early warning, Orange = serious warning, Red = critical warning. Only Orange and Red levels are allowed to generate a School Incident from a School Academic Alert."
-msgstr "Warna peringatan tingkat ini dalam Sistem Peringatan Akademik Tiga Warna (Bab 8.3 Panduan Sekolah): Kuning = peringatan dini, Oranye = peringatan serius, Merah = peringatan kritis. Hanya tingkat Oranye dan Merah yang diizinkan menghasilkan Insiden Sekolah dari Peringatan Akademik Sekolah."
+msgid ""
+"Warning color of this level in the Three-Color Academic Warning System (Bab "
+"8.3 of the School Guideline): Yellow = early warning, Orange = serious "
+"warning, Red = critical warning. Only Orange and Red levels are allowed to "
+"generate a School Incident from a School Academic Alert."
+msgstr ""
+"Warna peringatan tingkat ini dalam Sistem Peringatan Akademik Tiga Warna "
+"(Bab 8.3 Panduan Sekolah): Kuning = peringatan dini, Oranye = peringatan "
+"serius, Merah = peringatan kritis. Hanya tingkat Oranye dan Merah yang "
+"diizinkan menghasilkan Insiden Sekolah dari Peringatan Akademik Sekolah."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__website_message_ids
@@ -2128,6 +2607,13 @@ msgstr "Riwayat komunikasi situs web"
 #: model:ir.ui.menu,name:ssi_school_incident.school_incident_weekly_review_menu
 msgid "Weekly Case Reviews"
 msgstr "Tinjauan Kasus Mingguan"
+
+#. module: ssi_school_incident
+#: model:ir.module.category,name:ssi_school_incident.school_incident_weekly_review_data_ownership_module_category
+#, fuzzy
+#| msgid "Weekly Review User"
+msgid "Weekly Review"
+msgstr "Pengguna Tinjauan Mingguan"
 
 #. module: ssi_school_incident
 #: model_terms:ir.ui.view,arch_db:ssi_school_incident.school_incident_weekly_review_view_form
@@ -2159,6 +2645,18 @@ msgstr "Apa yang Terjadi"
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_incident_parent_contact__contact_method__whatsapp
 msgid "WhatsApp"
 msgstr "WhatsApp"
+
+#. module: ssi_school_incident
+#: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__state
+#: model:ir.model.fields,help:ssi_school_incident.field_school_incident__state
+#: model:ir.model.fields,help:ssi_school_incident.field_school_incident_weekly_review__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
 
 #. module: ssi_school_incident
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_academic_alert_level__color__yellow
