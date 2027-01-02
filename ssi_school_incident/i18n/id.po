@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: \n"
+"Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
 "Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-school-"
 "incident-14/ssi_school_incident/id/>\n"
 "Language: id\n"
@@ -14,6 +14,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"PO-Revision-Date: 2027-01-02 08:39+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. module: ssi_school_incident
 #: code:addons/ssi_school_incident/models/school_academic_alert.py:0
@@ -30,11 +32,12 @@ msgstr ""
 "\n"
 "Konteks: Membuat Insiden dari Peringatan Akademik\n"
 "ID Database: %s\n"
-"Masalah: Pembuatan Insiden hanya diizinkan untuk tingkat peringatan Oranye "
+"Masalah: Pembuatan Insiden hanya diizinkan untuk tingkat peringatan Oranye\n"
 "atau Merah\n"
 "Solusi: Evaluasi peringatan ini terlebih dahulu (tombol Evaluasi) "
-"menggunakan Konteks Evaluasi yang memicu Tingkat Peringatan Akademik Oranye/"
-"Merah, lalu coba lagi\n"
+"menggunakan\n"
+"Konteks Evaluasi yang memicu Tingkat Peringatan Akademik Oranye/Merah, lalu "
+"coba lagi\n"
 
 #. module: ssi_school_incident
 #: code:addons/ssi_school_incident/wizards/escalate_incident.py:0
@@ -51,10 +54,10 @@ msgstr ""
 "\n"
 "Konteks: Eskalasi insiden ke tingkat penanganan yang lebih tinggi\n"
 "ID Database: %s\n"
-"Masalah: Insiden '%s' saat ini tidak diizinkan untuk dieskalasi (periksa "
-"status/kebijakan)\n"
-"Solusi: Pastikan insiden berstatus Terbuka dan Anda termasuk dalam grup yang "
-"diizinkan oleh kebijakan eskalasi\n"
+"Masalah: Insiden '%s' saat ini tidak diizinkan untuk dieskalasi\n"
+"(periksa status/kebijakan)\n"
+"Solusi: Pastikan insiden berstatus Terbuka dan Anda termasuk dalam grup\n"
+"yang diizinkan oleh kebijakan eskalasi\n"
 
 #. module: ssi_school_incident
 #: code:addons/ssi_school_incident/models/school_incident.py:0
@@ -71,7 +74,7 @@ msgstr ""
 "Konteks: Eskalasi insiden ke tingkat penanganan yang lebih tinggi\n"
 "ID Database: %s\n"
 "Masalah: Tidak ada kriteria eskalasi yang dipilih\n"
-"Solusi: Pilih setidaknya satu kriteria eskalasi yang membenarkan pemindahan "
+"Solusi: Pilih setidaknya satu kriteria eskalasi yang membenarkan pemindahan\n"
 "kasus ini ke tingkat penanganan tujuan\n"
 
 #. module: ssi_school_incident
@@ -92,7 +95,8 @@ msgstr ""
 "Masalah: Kriteria eskalasi berikut tidak menargetkan tingkat ini:\n"
 "%s\n"
 "Solusi: Batalkan pilihan kriteria yang tercantum, atau pilih hanya kriteria "
-"yang Tingkat Tujuannya sesuai dengan tingkat eskalasi\n"
+"yang\n"
+"Tingkat Tujuannya sesuai dengan tingkat eskalasi\n"
 
 #. module: ssi_school_incident
 #: code:addons/ssi_school_incident/models/school_academic_alert.py:0
@@ -109,7 +113,8 @@ msgstr ""
 "Konteks: Evaluasi Peringatan Akademik\n"
 "ID Database: %s\n"
 "Masalah: Konteks Evaluasi tidak dapat dievaluasi: %s\n"
-"Solusi: Perbaiki Konteks Evaluasi agar menjadi kode sumber Python yang valid "
+"Solusi: Perbaiki Konteks Evaluasi agar menjadi kode sumber Python yang "
+"valid\n"
 "dan hanya menugaskan variabel lokal, mis. 'trigger_count = 3'\n"
 
 #. module: ssi_school_incident
@@ -129,7 +134,7 @@ msgstr ""
 "ID Database: %s\n"
 "Masalah: Kode Python dari Tingkat Peringatan Akademik '%s' tidak dapat "
 "dievaluasi: %s\n"
-"Solusi: Perbaiki Kode Python tingkat peringatan tersebut agar menetapkan "
+"Solusi: Perbaiki Kode Python tingkat peringatan tersebut agar menetapkan\n"
 "variabel lokal boolean bernama 'result'\n"
 
 #. module: ssi_school_incident
@@ -168,8 +173,6 @@ msgstr "Akademik"
 
 #. module: ssi_school_incident
 #: model:ir.module.category,name:ssi_school_incident.school_academic_alert_data_ownership_module_category
-#, fuzzy
-#| msgid "Academic Alerts"
 msgid "Academic Alert"
 msgstr "Peringatan Akademik"
 
@@ -376,7 +379,7 @@ msgstr "Tingkat Peringatan"
 #: model:res.groups,name:ssi_school_incident.school_incident_all_group
 #: model:res.groups,name:ssi_school_incident.school_incident_weekly_review_all_group
 msgid "All"
-msgstr ""
+msgstr "Semua"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_academic_alert__allowed_policy_template_ids
@@ -611,7 +614,7 @@ msgstr "Mitra Perusahaan"
 #: model:res.groups,name:ssi_school_incident.school_incident_company_child_group
 #: model:res.groups,name:ssi_school_incident.school_incident_weekly_review_company_child_group
 msgid "Company and All Child Companies"
-msgstr ""
+msgstr "Perusahaan dan Semua Anak Perusahaan"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__company_id
@@ -1061,6 +1064,8 @@ msgid ""
 "Free-form note attached to the document, used for any additional remarks or "
 "information related to the transaction."
 msgstr ""
+"Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau "
+"informasi tambahan terkait transaksi."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__subject_note
@@ -1816,6 +1821,12 @@ msgid ""
 "* Used for reporting/printing documents that require the company-level\n"
 "  partner instead of the responsible user's partner."
 msgstr ""
+"Mitra (res.partner) yang terkait dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra "
+"tingkat\n"
+"  perusahaan, bukan mitra milik pengguna penanggung jawab."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_incident__contact_method__phone
@@ -2543,10 +2554,8 @@ msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
 
 #. module: ssi_school_incident
 #: model:res.groups,name:ssi_school_incident.school_incident_validator_group
-#, fuzzy
-#| msgid "Need Validation"
 msgid "Validator"
-msgstr "Perlu Validasi"
+msgstr "Validator"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,field_description:ssi_school_incident.field_school_incident_escalation_criteria__verification_method
@@ -2555,10 +2564,8 @@ msgstr "Metode Verifikasi"
 
 #. module: ssi_school_incident
 #: model:res.groups,name:ssi_school_incident.school_incident_viewer_group
-#, fuzzy
-#| msgid "Reviewer"
 msgid "Viewer"
-msgstr "Pemeriksa"
+msgstr "Penampil"
 
 #. module: ssi_school_incident
 #: model:ir.model.fields,help:ssi_school_incident.field_school_academic_alert__color
@@ -2610,10 +2617,8 @@ msgstr "Tinjauan Kasus Mingguan"
 
 #. module: ssi_school_incident
 #: model:ir.module.category,name:ssi_school_incident.school_incident_weekly_review_data_ownership_module_category
-#, fuzzy
-#| msgid "Weekly Review User"
 msgid "Weekly Review"
-msgstr "Pengguna Tinjauan Mingguan"
+msgstr "Tinjauan Mingguan"
 
 #. module: ssi_school_incident
 #: model_terms:ir.ui.view,arch_db:ssi_school_incident.school_incident_weekly_review_view_form
@@ -2657,6 +2662,11 @@ msgid ""
 "* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
 "  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan oleh mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
 
 #. module: ssi_school_incident
 #: model:ir.model.fields.selection,name:ssi_school_incident.selection__school_academic_alert_level__color__yellow
